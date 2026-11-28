@@ -1,0 +1,463 @@
+[
+ {
+  "clip": "lum_flash",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 13.59,
+   "last_fail": {
+    "s": 0.5,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.35,
+   "dim_area_pct": 13.29,
+   "light_loss_pct": 23.96,
+   "mask_jitter": 0.509,
+   "gt_recall_pct": 79.4,
+   "gt_precision_pct": 93.5,
+   "psnr_outside_db": 46.9,
+   "sec": 12.5
+  },
+  "G": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 24.54,
+   "last_fail": {
+    "s": 0.5,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.35,
+   "dim_area_pct": 24.27,
+   "light_loss_pct": 32.4,
+   "mask_jitter": 0.47,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 87.7,
+   "psnr_outside_db": 37.8,
+   "sec": 12.2
+  },
+  "G2": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 16.59,
+   "last_fail": {
+    "s": 0.5,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.35,
+   "dim_area_pct": 16.56,
+   "light_loss_pct": 29.74,
+   "mask_jitter": 0.439,
+   "gt_recall_pct": 97.6,
+   "gt_precision_pct": 99.8,
+   "psnr_outside_db": 68.8,
+   "sec": 12.5
+  }
+ },
+ {
+  "clip": "red_flash",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 14.1,
+   "last_fail": {
+    "s": 0.25,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.15,
+   "dim_area_pct": 13.99,
+   "light_loss_pct": 33.24,
+   "mask_jitter": 0.612,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 91.2,
+   "psnr_outside_db": 36.4,
+   "sec": 18.8
+  },
+  "G": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 17.5,
+   "last_fail": {
+    "s": 0.25,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.15,
+   "dim_area_pct": 17.47,
+   "light_loss_pct": 36.0,
+   "mask_jitter": 0.562,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 93.2,
+   "psnr_outside_db": 44.4,
+   "sec": 19.3
+  },
+  "G2": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 15.3,
+   "last_fail": {
+    "s": 0.25,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.15,
+   "dim_area_pct": 15.29,
+   "light_loss_pct": 34.96,
+   "mask_jitter": 0.558,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 98.9,
+   "psnr_outside_db": 57.3,
+   "sec": 18.6
+  }
+ },
+ {
+  "clip": "lum_ext",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "휘도 연장"
+   ],
+   "mask_area_pct": 74.28,
+   "last_fail": {
+    "s": 0.25,
+    "G": [
+     "휘도 연장"
+    ],
+    "v1": [
+     "휘도 연장"
+    ]
+   },
+   "passed": true,
+   "s": 0.15,
+   "dim_area_pct": 72.36,
+   "light_loss_pct": 86.96,
+   "mask_jitter": 0.569,
+   "gt_recall_pct": 99.4,
+   "gt_precision_pct": 96.2,
+   "psnr_outside_db": 32.6,
+   "sec": 20.5
+  },
+  "G": {
+   "labels_before": [
+    "휘도 연장"
+   ],
+   "mask_area_pct": 0.0,
+   "passed": false,
+   "s": null,
+   "note": "마스크 없음(그 판정기가 위험을 못 찾음)",
+   "sec": 0.1
+  },
+  "G2": {
+   "labels_before": [
+    "휘도 연장"
+   ],
+   "mask_area_pct": 22.52,
+   "last_fail": {
+    "s": 0.08,
+    "G": [
+     "휘도 연장"
+    ],
+    "v1": [
+     "휘도 연장"
+    ]
+   },
+   "passed": false,
+   "s": null,
+   "note": "가장 강한 세기에서도 재판정 실패",
+   "sec": 18.5
+  }
+ },
+ {
+  "clip": "red_ext",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "적색 연장"
+   ],
+   "mask_area_pct": 55.52,
+   "last_fail": {
+    "s": 0.7,
+    "G": [
+     "적색 연장"
+    ],
+    "v1": [
+     "적색 연장"
+    ]
+   },
+   "passed": true,
+   "s": 0.5,
+   "dim_area_pct": 53.47,
+   "light_loss_pct": 41.94,
+   "mask_jitter": 0.323,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 97.9,
+   "psnr_outside_db": 46.1,
+   "sec": 14.0
+  },
+  "G": {
+   "labels_before": [
+    "적색 연장"
+   ],
+   "mask_area_pct": 0.0,
+   "passed": false,
+   "s": null,
+   "note": "마스크 없음(그 판정기가 위험을 못 찾음)",
+   "sec": 0.1
+  },
+  "G2": {
+   "labels_before": [
+    "적색 연장"
+   ],
+   "mask_area_pct": 18.78,
+   "last_fail": {
+    "s": 0.08,
+    "G": [
+     "적색 연장"
+    ],
+    "v1": [
+     "적색 연장"
+    ]
+   },
+   "passed": false,
+   "s": null,
+   "note": "가장 강한 세기에서도 재판정 실패",
+   "sec": 25.5
+  }
+ },
+ {
+  "clip": "scene",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "빠른 장면 전환"
+   ],
+   "mask_area_pct": 41.15,
+   "last_fail": {
+    "s": 0.35,
+    "G": [],
+    "v1": [
+     "빠른 장면 전환"
+    ]
+   },
+   "passed": true,
+   "s": 0.25,
+   "dim_area_pct": 40.76,
+   "light_loss_pct": 43.11,
+   "mask_jitter": 1.047,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 100.0,
+   "psnr_outside_db": 99.0,
+   "sec": 22.9
+  },
+  "G": {
+   "labels_before": [],
+   "mask_area_pct": 0.0,
+   "passed": false,
+   "s": null,
+   "note": "마스크 없음(그 판정기가 위험을 못 찾음)",
+   "sec": 0.1
+  },
+  "G2": {
+   "labels_before": [],
+   "mask_area_pct": 0.0,
+   "passed": false,
+   "s": null,
+   "note": "마스크 없음(그 판정기가 위험을 못 찾음)",
+   "sec": 0.1
+  }
+ },
+ {
+  "clip": "intersection",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "교집합"
+   ],
+   "mask_area_pct": 30.73,
+   "last_fail": {
+    "s": 0.35,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.25,
+   "dim_area_pct": 29.46,
+   "light_loss_pct": 73.33,
+   "mask_jitter": 1.047,
+   "gt_recall_pct": 29.5,
+   "gt_precision_pct": 100.0,
+   "psnr_outside_db": 99.0,
+   "sec": 13.9
+  },
+  "G": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 38.02,
+   "last_fail": {
+    "s": 0.35,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.25,
+   "dim_area_pct": 37.94,
+   "light_loss_pct": 74.2,
+   "mask_jitter": 0.524,
+   "gt_recall_pct": 37.9,
+   "gt_precision_pct": 100.0,
+   "psnr_outside_db": 99.0,
+   "sec": 12.6
+  },
+  "G2": {
+   "labels_before": [
+    "휘도 플래시"
+   ],
+   "mask_area_pct": 34.9,
+   "last_fail": {
+    "s": 0.35,
+    "G": [
+     "휘도 플래시"
+    ],
+    "v1": [
+     "휘도 플래시"
+    ]
+   },
+   "passed": true,
+   "s": 0.25,
+   "dim_area_pct": 34.81,
+   "light_loss_pct": 73.87,
+   "mask_jitter": 0.733,
+   "gt_recall_pct": 34.8,
+   "gt_precision_pct": 100.0,
+   "psnr_outside_db": 99.0,
+   "sec": 12.3
+  }
+ },
+ {
+  "clip": "pattern",
+  "fps": 24.0,
+  "frames": 192,
+  "v1": {
+   "labels_before": [
+    "정적 공간 패턴"
+   ],
+   "mask_area_pct": 32.29,
+   "last_fail": {
+    "s": 0.5,
+    "G": [],
+    "v1": [
+     "정적 공간 패턴"
+    ]
+   },
+   "passed": true,
+   "s": 0.35,
+   "dim_area_pct": 30.99,
+   "light_loss_pct": 43.29,
+   "mask_jitter": 0.891,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 74.9,
+   "psnr_outside_db": 28.2,
+   "sec": 20.0
+  },
+  "G": {
+   "labels_before": [
+    "정적 공간 패턴"
+   ],
+   "mask_area_pct": 69.6,
+   "last_fail": {
+    "s": 0.5,
+    "G": [],
+    "v1": [
+     "정적 공간 패턴"
+    ]
+   },
+   "passed": true,
+   "s": 0.35,
+   "dim_area_pct": 67.44,
+   "light_loss_pct": 60.25,
+   "mask_jitter": 0.0,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 84.6,
+   "psnr_outside_db": 33.7,
+   "sec": 20.0
+  },
+  "G2": {
+   "labels_before": [
+    "정적 공간 패턴"
+   ],
+   "mask_area_pct": 24.73,
+   "last_fail": {
+    "s": 0.5,
+    "G": [],
+    "v1": [
+     "정적 공간 패턴"
+    ]
+   },
+   "passed": true,
+   "s": 0.35,
+   "dim_area_pct": 24.34,
+   "light_loss_pct": 40.22,
+   "mask_jitter": 0.568,
+   "gt_recall_pct": 100.0,
+   "gt_precision_pct": 97.6,
+   "psnr_outside_db": 55.4,
+   "sec": 20.5
+  }
+ }
+]
