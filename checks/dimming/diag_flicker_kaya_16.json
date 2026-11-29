@@ -1,0 +1,44 @@
+{
+ "id": "kaya_16",
+ "fps": 24.0,
+ "frames": 520,
+ "v1_toggle6_area_pct": 0.0,
+ "v1_toggle_rate": 0.138,
+ "H_toggle6_area_pct": 0.0,
+ "H_toggle_rate": 0.733,
+ "U_toggle6_area_pct": 0.0,
+ "U_toggle_rate": 0.527,
+ "U_s006_v1_labels": [
+  "휘도 플래시"
+ ],
+ "U_s006_flash_frames": 16,
+ "U_mask_change_area_at_flash_pct": 4.44,
+ "U_mask_change_area_else_pct": 1.16,
+ "U_held_s006": {
+  "G": [],
+  "v1": [],
+  "passed": true
+ },
+ "H_s006_v1_labels": [
+  "휘도 플래시"
+ ],
+ "H_s006_flash_frames": 98,
+ "H_mask_change_area_at_flash_pct": 0.72,
+ "H_mask_change_area_else_pct": 1.62,
+ "H_held_s006": {
+  "G": [],
+  "v1": [
+   "휘도 플래시"
+  ],
+  "passed": false
+ },
+ "v1_s006_v1_labels": [],
+ "v1_s006_flash_frames": 0,
+ "v1_mask_change_area_at_flash_pct": null,
+ "v1_mask_change_area_else_pct": 0.6,
+ "v1_held_s006": {
+  "G": [],
+  "v1": [],
+  "passed": true
+ }
+}
