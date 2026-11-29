@@ -157,14 +157,20 @@ def mask_g2(x, fps):
             if last is not None:
                 M[t] = np.maximum(M[t], last.astype(np.float32))
     del xt, lum; torch.cuda.empty_cache()
-    k = max(1, int(round(0.1 * ppd))) | 1
-    ker = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
-    sig = 0.25 * ppd
+    # 채운 뒤 바깥으로만 부드럽게(2026-11-29 Kaya 에서 수정 — 흩어진 전이 픽셀을 흐리면 안쪽 가중치가 0.35–0.7 로 떨어져 감광 부족):
+    # 이진화 → 0.3° 닫기 → 0.15° 넓히기 → 0.15° 가우시안 → 안쪽은 1 유지
+    kc = max(1, int(round(0.3 * ppd))) | 1; kd = max(1, int(round(0.15 * ppd))) | 1
+    ker = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kc, kc)); kerd = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (kd, kd))
+    sig = 0.15 * ppd
+
+    def fill(a):
+        b = cv2.dilate(cv2.morphologyEx((a > 0.5).astype(np.uint8), cv2.MORPH_CLOSE, ker), kerd).astype(np.float32)
+        return cv2.GaussianBlur(b, (0, 0), sig)
 
     def post(A):
         if not A.any():
             return A
-        out = np.stack([cv2.GaussianBlur(cv2.morphologyEx(A[t], cv2.MORPH_CLOSE, ker), (0, 0), sig) if A[t].any() else A[t] for t in range(T)])
+        out = np.stack([np.maximum(fill(A[t]), (A[t] > 0.5).astype(np.float32)) if A[t].any() else A[t] for t in range(T)])
         n = max(1, int(round(0.2 * fps)))                                       # 시간 램프: 앞뒤 0.2 초 선형
         kern = np.r_[np.linspace(0, 1, n + 1), np.linspace(1, 0, n + 1)[1:]]
         lv = out.max((1, 2))
