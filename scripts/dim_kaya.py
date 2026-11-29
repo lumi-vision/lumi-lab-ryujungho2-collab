@@ -126,6 +126,11 @@ def main():
             tmax = int(np.argmax(np.maximum(V, H).reshape(len(x), -1).mean(1)))
             panels.append(("orig", x[tmax]))
             allv = {"v1": (V, np.zeros_like(V)), "H": (H, GR), "U": (np.maximum(V, H), GR)}   # U = v1 ∪ H (교차 관문용 합집합)
+            if any(k.endswith("h") for k in vs):                                   # 시간 고정(±0.5 초 최대값) — 마스크 켜짐·꺼짐 순간이 새 깜빡임을 만드는 것 방지(diag_flicker_kaya_16)
+                from diag_dim_flicker import hold
+                Uu = np.maximum(V, H)
+                allv["Hh"] = (hold(H, fps), hold(GR, fps) if GR.any() else GR)
+                allv["Uh"] = (hold(Uu, fps), hold(GR, fps) if GR.any() else GR)
             for name, (M8, R8) in {k: allv[k] for k in vs}.items():
                 if not (M8.any() or R8.any()):
                     row[name] = {"passed": False, "note": "마스크 없음"}; continue
