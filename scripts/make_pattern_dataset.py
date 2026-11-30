@@ -4,7 +4,7 @@
     python scripts/make_pattern_dataset.py gen --n 200000  # 합성 (재개 가능)
     python scripts/make_pattern_dataset.py sheet           # 확인용 정지 프레임 모음
 
-조건(사용자 결정): 640×360 · 15.6″ 56 cm 시청 · 6–10 cpd · 쌍 ≥ 6 · 대비 ≥ 20 cd/m² · 면적 ≥ 25 % = 위험(정지/동적 구분 없이 보수적으로).
+조건(사용자 결정, 12-01 갱신): 640×360 · 15.6″ 56 cm · **6–8 cpd** · 쌍 ≥ 6 · **측정 대비 ≥ 40 cd/m²** · 면적 ≥ 25 % = 위험(정지/동적 구분 없이 보수적으로).
 물리 한계: 이 조건의 1 도당 픽셀 18.3–18.7 → 나이퀴스트 9.2–9.3 cpd. 10 cpd 는 그릴 수 없고 9 cpd 근처는 앨리어싱 → **6.0–8.5 cpd** 로 생성.
 원본(이전 데이터셋과 겹치지 않는 새 영상): Tears of Steel(CC BY, 실사·사람) · DAVIS 2017 trainval/test-dev/test-challenge(실제 사람·동물·사물, 비상업 연구).
 분할: DAVIS trainval = 사람이 그린 정답 · 나머지 = torchvision Mask R-CNN v2(COCO, 점수 ≥ 0.6).
@@ -38,7 +38,7 @@ VIEW = (15.6, 56.0)
 OUT = ROOT / "data" / "pattern_synth_6_8cpd"
 SRC = ROOT / "data" / "sources_new"
 FR = SRC / "frames"                     # 640×360 원본 프레임(JPEG q95 — 무늬가 아니라 바탕) + 마스크
-CPD_LO, CPD_HI = 6.0, 8.5
+CPD_LO, CPD_HI = 6.0, 8.0                 # 2026-12-01 사용자 결정: 6–8 cpd(EF 합의 범위 안)
 SS = 4
 WHITE = 200.0
 
@@ -208,7 +208,7 @@ def compose(img_bgr, lab, rng, dev):
     Ys = Y_of(src_lin) * WHITE
     # 장면 위에 새기기(v2, 2026-11-30 시범 확인 후): 바탕 밝기 = 살짝 흐린 원래 밝기(물체·조명·윤곽 유지)를 허용 범위로 옮김,
     # 무늬 = 바탕 ± ΔL/2. 허용 범위: 어두운 막대 ≥ 1 이고 < 160, 밝은 막대 ≤ 200 → 대비 ΔL 은 레시피 그대로 보장.
-    dL = float(rng.uniform(40.0, 100.0))
+    dL = float(rng.uniform(55.0, 110.0))                                     # 2026-12-01: 측정 대비 ≥ 40 이 되도록(앤티에일리어싱 감쇠 여유)
     lo, hi = dL / 2 + 1.0, min(WHITE - dL / 2, 160.0 + dL / 2 - 1.0)
     base = cv2.GaussianBlur(Ys, (0, 0), 1.5)
     b0, b1 = np.percentile(base[m], 2), np.percentile(base[m], 98)
@@ -236,7 +236,7 @@ def compose(img_bgr, lab, rng, dev):
     t = torch.from_numpy(Yo).to(dev)[None, None]
     lc = (torch.nn.functional.max_pool2d(t, k, 1, k // 2) + torch.nn.functional.max_pool2d(-t, k, 1, k // 2))[0, 0, :H, :W].cpu().numpy()
     contrast = float(np.median(lc[core]))
-    if contrast < 25.0:
+    if contrast < 40.0:                                                      # 2026-12-01 사용자 결정: 대비 40 cd/m² 이상
         return None
     wide = cv2.erode(m.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (int(6 * per) | 1,) * 2)).any()
     if not wide:
@@ -259,19 +259,23 @@ def compose(img_bgr, lab, rng, dev):
     return out, m, prm
 
 
-def gen(n_total, seed=20261130):
+def gen(n_total, seed=20261130, start=None, end=None):
+    """start/end 가 있으면 그 번호 구간만(병렬 작업자) — meta_<start>.jsonl 에 기록, 구간 안에서 재개. 없으면 0 부터 meta.jsonl."""
+    cv2.setNumThreads(2)
     idx = json.loads((FR / "index.json").read_text(encoding="utf-8"))
     vids = sorted({r["video"] for r in idx})
     val = set(random.Random(seed).sample(vids, max(1, len(vids) // 10)))
     (OUT / "images").mkdir(parents=True, exist_ok=True); (OUT / "masks").mkdir(parents=True, exist_ok=True)
-    meta_p = OUT / "meta.jsonl"
+    meta_p = OUT / ("meta.jsonl" if start is None else f"meta_{start:06d}.jsonl")
     done = sum(1 for _ in open(meta_p, encoding="utf-8")) if meta_p.exists() else 0
+    if start is not None:
+        done += start; n_total = end
     seen = set()
     if meta_p.exists():
         for l in open(meta_p, encoding="utf-8"):
             seen.add(json.loads(l)["md5"])
     dev = "cuda"
-    rng = np.random.default_rng(seed + done)
+    rng = np.random.default_rng(seed + done + (0 if start is None else 7919 * (start + 1)))
     order = np.random.default_rng(seed).permutation(len(idx))
     k = done; tries = 0
     with open(meta_p, "a", encoding="utf-8") as fm:
@@ -303,6 +307,23 @@ def gen(n_total, seed=20261130):
     print("gen 완료", k, "버림", tries)
 
 
+def merge():
+    """작업자별 meta 를 합쳐 meta_all.jsonl — 번호 순, 이미지 해시 전체 중복 검사."""
+    recs = []
+    for p in sorted(OUT.glob("meta*.jsonl")):
+        if p.name == "meta_all.jsonl":
+            continue
+        recs += [json.loads(l) for l in open(p, encoding="utf-8")]
+    recs.sort(key=lambda r: r["id"])
+    ids = [r["id"] for r in recs]; md5 = [r["md5"] for r in recs]
+    dup_id = len(ids) - len(set(ids)); dup_md5 = len(md5) - len(set(md5))
+    miss = [r["id"] for r in recs if not (OUT / r["image"]).exists()]
+    with open(OUT / "meta_all.jsonl", "w", encoding="utf-8") as f:
+        for r in recs:
+            f.write(json.dumps(r, ensure_ascii=False) + chr(10))
+    print("합계", len(recs), "번호 중복", dup_id, "이미지 중복", dup_md5, "파일 없음", len(miss))
+
+
 def sheet(n=24):
     recs = [json.loads(l) for l in open(OUT / "meta.jsonl", encoding="utf-8")][:n]
     tiles = []
@@ -318,5 +339,6 @@ def sheet(n=24):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("--n", type=int, default=200000)
+    ap.add_argument("--start", type=int); ap.add_argument("--end", type=int)
     a = ap.parse_args(); sys.stdout.reconfigure(encoding="utf-8")
-    {"prep": prep, "gen": lambda: gen(a.n), "sheet": sheet}[a.cmd]()
+    {"prep": prep, "gen": lambda: gen(a.n, start=a.start, end=a.end), "sheet": sheet, "merge": merge}[a.cmd]()
