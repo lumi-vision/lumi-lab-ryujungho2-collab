@@ -13,7 +13,7 @@
   밝기: 어두운 막대 2–100 cd/m²(< 160), 차 40–120 cd/m², 밝은 막대 ≤ 200(화면 최대). 저장 PNG(무손실 — JPEG 는 2–3 px 줄무늬를 뭉갬).
 레시피 검증(판정기 아님 — 사용자 요청대로 판정기 실행 안 함): 그린 결과에서 ① 영역 안 국소 대비 중앙값 ≥ 25 cd/m² ② 주된 주파수가 의도 ±12 %(앨리어싱 없음, 동심원 제외)
   ③ 보이는 면적 ≥ 27 % ④ 영역 안 어딘가 폭 ≥ 6 주기(쌍 ≥ 6). 못 미치면 버리고 다시.
-출력: data/pattern_synth_6_8cpd/images/<묶음>/<id>.png · masks/<묶음>/<id>.png(보이는 무늬 영역) · meta.jsonl · split(영상 단위 9:1)
+출력: data/pattern_synth_6_8cpd/images/<묶음>/<id>.png · masks/<묶음>/<id>.png(보이는 무늬 영역) · meta_all.jsonl(merge) · README: docs/datasets/pattern_synth_6_8cpd_README.md
 """
 from __future__ import annotations
 
@@ -298,7 +298,7 @@ def gen(n_total, seed=20261130, start=None, end=None):
             cv2.imwrite(str(OUT / "images" / b / f"{sid}.png"), out, [cv2.IMWRITE_PNG_COMPRESSION, 3])
             cv2.imwrite(str(OUT / "masks" / b / f"{sid}.png"), (m * 255).astype(np.uint8), [cv2.IMWRITE_PNG_COMPRESSION, 9])
             rec = {"id": sid, "image": f"images/{b}/{sid}.png", "mask": f"masks/{b}/{sid}.png", "label": "위험",
-                   "source": r["src"], "video": r["video"], "frame": Path(r["path"]).name, "split": "val" if r["video"] in val else "train",
+                   "source": r["src"], "video": r["video"], "frame": Path(r["path"]).name,
                    "md5": h, **prm}
             fm.write(json.dumps(rec, ensure_ascii=False) + "\n")
             k += 1
@@ -320,6 +320,7 @@ def merge():
     miss = [r["id"] for r in recs if not (OUT / r["image"]).exists()]
     with open(OUT / "meta_all.jsonl", "w", encoding="utf-8") as f:
         for r in recs:
+            r.pop("split", None)                                               # 12-01 사용자 결정: 학습/검증 구분 칸 없이 넘김(나누기는 받는 쪽, video 단위 권장)
             f.write(json.dumps(r, ensure_ascii=False) + chr(10))
     print("합계", len(recs), "번호 중복", dup_id, "이미지 중복", dup_md5, "파일 없음", len(miss))
 
