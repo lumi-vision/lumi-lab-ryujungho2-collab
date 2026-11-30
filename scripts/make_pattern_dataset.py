@@ -172,7 +172,9 @@ def region(lab, mode, rng):
             if m.mean() >= 0.30:
                 return m
         return None
-    if mode == "bg":
+    if mode == "bg":                                                         # 앞에 사람·사물이 있어야(가림이 있어야) 배경 배치
+        if fg.mean() < 0.03:
+            return None
         m = ~fg
         return m if m.mean() >= 0.30 else None
     # panel: 큰 판(벽·화면) — 둥근 사각형/타원, 회전, 앞 사물이 가림
@@ -194,7 +196,7 @@ def region(lab, mode, rng):
 
 def compose(img_bgr, lab, rng, dev):
     """한 장 합성 → (결과 BGR uint8, 보이는 무늬 마스크, 파라미터) 또는 None(레시피 검증 실패)."""
-    mode = rng.choice(["bg", "panel", "fg"], p=[0.4, 0.4, 0.2])
+    mode = rng.choice(["bg", "panel", "fg"], p=[0.35, 0.35, 0.3])
     m = region(lab, mode, rng)
     if m is None:
         mode = "panel"; m = region(lab, mode, rng)
@@ -203,27 +205,24 @@ def compose(img_bgr, lab, rng, dev):
     kind = rng.choice(["straight", "wavy", "concentric", "checker"], p=[0.35, 0.25, 0.2, 0.2])
     P, prm = pattern(kind, rng, dev)
     src_lin = lin(img_bgr[..., ::-1] / 255.0)
-    Ys = Y_of(src_lin) * WHITE + 1.0
-    # 음영: 작은 흐림 / 큰 흐림 의 비(국소 조명) — 무늬 대비를 지키도록 0.8–1.2 로 제한
-    shade = np.clip((cv2.GaussianBlur(Ys, (0, 0), 3) / cv2.GaussianBlur(Ys, (0, 0), 25)) ** rng.uniform(0.3, 0.6), 0.8, 1.2)
-    # 색: 영역 평균 색도 + 무채색 섞기
-    mean_c = src_lin[m].mean(0) + 1e-4
-    c = mean_c / max(Y_of(mean_c), 1e-4)
-    sat = rng.uniform(0.0, 0.7)
-    c = sat * c + (1 - sat) * np.ones(3)
-    c = c / Y_of(c)
-    Lmax_disp = WHITE / max(c.max(), 1.0) / 1.2                              # 음영 1.2 배에도 채널 포화 없게
-    for _ in range(3):
-        Ld = rng.uniform(2.0, 100.0)
-        dL = rng.uniform(40.0, 120.0)
-        Lb = min(Ld + dL, Lmax_disp)
-        if Lb - Ld >= 40.0:
-            break
-    else:
-        return None
-    Lp = (Ld + (Lb - Ld) * P) * shade
-    rgb = (Lp / WHITE)[..., None] * c[None, None]
-    # 경계 1 px 부드럽게(분할 경계의 계단 완화), 가림은 그대로
+    Ys = Y_of(src_lin) * WHITE
+    # 장면 위에 새기기(v2, 2026-11-30 시범 확인 후): 바탕 밝기 = 살짝 흐린 원래 밝기(물체·조명·윤곽 유지)를 허용 범위로 옮김,
+    # 무늬 = 바탕 ± ΔL/2. 허용 범위: 어두운 막대 ≥ 1 이고 < 160, 밝은 막대 ≤ 200 → 대비 ΔL 은 레시피 그대로 보장.
+    dL = float(rng.uniform(40.0, 100.0))
+    lo, hi = dL / 2 + 1.0, min(WHITE - dL / 2, 160.0 + dL / 2 - 1.0)
+    base = cv2.GaussianBlur(Ys, (0, 0), 1.5)
+    b0, b1 = np.percentile(base[m], 2), np.percentile(base[m], 98)
+    span = float(rng.uniform(0.5, 1.0)) * (hi - lo)                          # 원래 명암 폭을 얼마나 살릴지
+    off = float(rng.uniform(lo, hi - span))
+    base_m = off + span * np.clip((base - b0) / max(b1 - b0, 1e-3), 0, 1)
+    Lp = base_m + dL * (P - 0.5)
+    # 색: 원래 색도 유지(채도 비율 조절), 휘도만 Lp
+    chroma = src_lin / np.maximum(Y_of(src_lin), 1e-3)[..., None]
+    sat = float(rng.uniform(0.3, 1.0))
+    c = sat * chroma + (1 - sat)
+    c = c / np.maximum(Y_of(c), 1e-3)[..., None]
+    rgb = np.clip((Lp / WHITE)[..., None] * c, 0, 1)
+    Ld, Lb = float(np.median((base_m - dL / 2)[m])), float(np.median((base_m + dL / 2)[m]))
     a = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 0.7)
     a = np.where(m, np.maximum(a, 0.5), a * (cv2.dilate(m.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0))
     out_lin = src_lin * (1 - a[..., None]) + rgb * a[..., None]
