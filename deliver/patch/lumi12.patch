@@ -1,0 +1,38 @@
+--- a/웹플레이어/colab/b2_video.py
++++ b/웹플레이어/colab/b2_video.py
+@@ -245,6 +245,13 @@
+ 
+ 
+ def process_b2(source, destination, version="1.0", analysis_mode="verify", hazard_types=None, *, report=None):
++    if version == "1.2":
++        # 루미 1.2: 격자 판정기 G(GPU) + 사람 선호 감광 + 교차 재검사 — colab/lumi12/engine.py (입출력 계약은 1.0/1.1 과 같음)
++        from lumi12.engine import process_lumi12
++        return process_lumi12(source, destination, analysis_mode, hazard_types, report=report,
++                              deadline=monotonic() + float(os.getenv("LUMI_JOB_TIMEOUT", "1800")),
++                              helpers={"probe": probe, "source_timing": source_timing,
++                                       "candidate_encoder": candidate_encoder, "AnalysisProgress": AnalysisProgress})
+     if analysis_mode not in {"detect", "verify"}:
+         raise ValueError("지원하지 않는 루미 분석 모드입니다.")
+     verify = analysis_mode == "verify"
+--- a/웹플레이어/server/contracts.py
++++ b/웹플레이어/server/contracts.py
+@@ -7,14 +7,16 @@
+ B2_MODEL = {"id": B2_ID, "name": "루미 1.0", "format": "b2", "input_range": "0_1", "builtin": True}
+ LUMI11_ID = "lumi-partial-1-1"
+ LUMI11_MODEL = {**B2_MODEL, "id": LUMI11_ID, "name": "루미 1.1"}
+-B2_MODELS = {B2_ID: B2_MODEL, LUMI11_ID: LUMI11_MODEL}
+-B2_VERSIONS = {B2_ID: "1.0", LUMI11_ID: "1.1"}
++LUMI12_ID = "lumi-grid-1-2"
++LUMI12_MODEL = {**B2_MODEL, "id": LUMI12_ID, "name": "루미 1.2"}
++B2_MODELS = {B2_ID: B2_MODEL, LUMI11_ID: LUMI11_MODEL, LUMI12_ID: LUMI12_MODEL}
++B2_VERSIONS = {B2_ID: "1.0", LUMI11_ID: "1.1", LUMI12_ID: "1.2"}
+ HazardType = Literal[
+     "휘도 플래시", "교집합", "빠른 장면 전환", "적색 플래시",
+     "휘도 연장", "적색 연장", "정적 공간 패턴", "동적 공간 패턴",
+ ]
+ HAZARD_TYPES = get_args(HazardType)
+-B2_HAZARD_TYPES = {B2_ID: HAZARD_TYPES[:-1], LUMI11_ID: HAZARD_TYPES}
++B2_HAZARD_TYPES = {B2_ID: HAZARD_TYPES[:-1], LUMI11_ID: HAZARD_TYPES, LUMI12_ID: HAZARD_TYPES}
+ HazardSelection = Annotated[list[HazardType], Field(min_length=1, max_length=len(HAZARD_TYPES))]
+ ROI_ID = "lumi-spectral-roi-1-2"
+ ROI_MODEL = {"id": ROI_ID, "name": "루미 부분 감광 · ROI 1.2", "format": "roi", "input_range": "0_1", "builtin": True}

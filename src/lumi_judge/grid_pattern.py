@@ -35,6 +35,9 @@ TRACE_STEP = 0.25            # 경로 표본 간격(px): 1 px 이면 7 cpd 줄�
 COHERENCE_2D = 0.5            # 칸 안 방향 일관성(|평균 e^{i2θ}|)이 이보다 낮으면 2 차원 반복 무늬(체커·점 열) → 방향 대신 주파수로만 연결 (구현 선택)
 HALF_AMP = 0.5                # 패턴 경계 = 영역 핵심 진폭의 절반(대칭 필터의 계단 응답이 실제 경계에서 50 %) — 면적은 이 경계 안의 픽셀
 AREA_MIN, MIN_PAIRS = 0.40, 6
+# 1.2 (2026-11-30): 가장자리 씨앗 = '판단 불가' — 경로 길이 × 영역 주파수 < 6 주기(6 쌍을 담을 수 없음)인데 실패한 씨앗은 확인 비율의 분모에서 뺀다.
+# 근거: 11-26 seeds_sweep 에서 발견·기록한 결함(영역 가장자리 씨앗이 '줄무늬 아님'으로 세어져 면적이 체계적으로 깎임, JUDGE_V2.md). False 면 이전 동작.
+EDGE_SEEDS_UNJUDGEABLE = True
 
 
 # 시청 조건 = (화면 대각선 인치, 시청 거리 cm). 영상이 그 대각선의 화면을 자기 가로세로 비율로 채운다고 본다(구현 선택).
@@ -271,7 +274,7 @@ class GridPatternJudge:
         if n == 0:
             return best
         cell_h, cell_w = self.h / self.rows, self.w / self.cols
-        cand_np = cand.cpu().numpy(); amp_np = amp.cpu().numpy()
+        cand_np = cand.cpu().numpy(); amp_np = amp.cpu().numpy(); cp_np = cp.cpu().numpy()
         for rid in range(n):
             cells = np.argwhere(lab == rid)
             if len(cells) == 0:
@@ -336,6 +339,12 @@ class GridPatternJudge:
             pairs, cpd = int(Pq[j]), float(C[j])
             # 표본 확인 면적: 영역 곳곳의 씨앗 중 규격대로(쌍 > 5·규칙적) 확인된 비율만큼만 면적으로 인정 — 질감이 한두 곳에서 우연히 맞는 경우 차단
             verified = float((Pq >= MIN_PAIRS).mean())
+            if EDGE_SEEDS_UNJUDGEABLE:
+                cpd_reg = float(np.median(cp_np[pat])) if pat.any() else 0.0
+                t_len = np.array([float(t[-1]) for _, t in profs])
+                judgeable = (t_len * cpd_reg >= MIN_PAIRS) | (Pq >= MIN_PAIRS)
+                if judgeable.any():
+                    verified = float((Pq >= MIN_PAIRS).sum() / judgeable.sum())
             best["regions"].append((area, verified, int(len(Pq))))
             area = area * verified
             dth = np.std([th_c[r, c] for r, c in cells])

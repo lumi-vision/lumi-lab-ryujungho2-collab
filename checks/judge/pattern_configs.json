@@ -1,0 +1,58 @@
+{
+ "A_old": {
+  "static_conf": "21/21",
+  "motion_conf": "16/16",
+  "labels": {
+   "TP": 3,
+   "FN": 7,
+   "TN": 121,
+   "FP": 0,
+   "sens": 0.3,
+   "spec": 1.0,
+   "acc": 0.947
+  },
+  "safe_fp": "0/296"
+ },
+ "A_edge": {
+  "static_conf": "21/21",
+  "motion_conf": "16/16",
+  "labels": {
+   "TP": 6,
+   "FN": 4,
+   "TN": 120,
+   "FP": 1,
+   "sens": 0.6,
+   "spec": 0.992,
+   "acc": 0.962
+  },
+  "safe_fp": "0/296"
+ },
+ "C_noedge": {
+  "static_conf": "21/21",
+  "motion_conf": "16/16",
+  "labels": {
+   "TP": 5,
+   "FN": 5,
+   "TN": 118,
+   "FP": 3,
+   "sens": 0.5,
+   "spec": 0.975,
+   "acc": 0.939
+  },
+  "safe_fp": "1/296"
+ },
+ "C_edge": {
+  "static_conf": "21/21",
+  "motion_conf": "16/16",
+  "labels": {
+   "TP": 8,
+   "FN": 2,
+   "TN": 58,
+   "FP": 63,
+   "sens": 0.8,
+   "spec": 0.479,
+   "acc": 0.504
+  },
+  "safe_fp": "83/296"
+ }
+}
