@@ -1,0 +1,255 @@
+{
+ "raters": [
+  "R1",
+  "R2",
+  "R3",
+  "R4"
+ ],
+ "n_answers": {
+  "R1": 101,
+  "R2": 101,
+  "R3": 100,
+  "R4": 101
+ },
+ "per_rater": {
+  "R1": {
+   "n_hard": 81,
+   "acc_model": 0.716,
+   "acc_B0": 0.438,
+   "diff_CI95": [
+    0.006,
+    0.455
+   ],
+   "weights_std": {
+    "light_loss": -1.434,
+    "dim_area": 1.408,
+    "s": 0.329,
+    "jitter": -0.029,
+    "held": 0.642,
+    "fam_G2": -0.992,
+    "fam_U": -0.056
+   }
+  },
+  "R2": {
+   "n_hard": 84,
+   "acc_model": 0.595,
+   "acc_B0": 0.411,
+   "diff_CI95": [
+    0.015,
+    0.309
+   ],
+   "weights_std": {
+    "light_loss": -0.256,
+    "dim_area": -0.016,
+    "s": 0.455,
+    "jitter": 0.176,
+    "held": 0.165,
+    "fam_G2": -0.676,
+    "fam_U": 0.214
+   }
+  },
+  "R3": {
+   "n_hard": 91,
+   "acc_model": 0.67,
+   "acc_B0": 0.423,
+   "diff_CI95": [
+    0.107,
+    0.387
+   ],
+   "weights_std": {
+    "light_loss": -0.099,
+    "dim_area": -0.017,
+    "s": -0.019,
+    "jitter": -0.644,
+    "held": -0.165,
+    "fam_G2": -1.12,
+    "fam_U": 0.523
+   }
+  },
+  "R4": {
+   "n_hard": 90,
+   "acc_model": 0.589,
+   "acc_B0": 0.317,
+   "diff_CI95": [
+    0.051,
+    0.485
+   ],
+   "weights_std": {
+    "light_loss": 0.267,
+    "dim_area": 0.323,
+    "s": 0.107,
+    "jitter": -0.029,
+    "held": 0.404,
+    "fam_G2": -0.495,
+    "fam_U": -0.006
+   }
+  }
+ },
+ "pooled": {
+  "n_hard": 346,
+  "acc_model": 0.697,
+  "acc_B0": 0.396,
+  "diff_CI95": [
+   0.177,
+   0.398
+  ],
+  "weights_std": {
+   "light_loss": -0.576,
+   "dim_area": 0.565,
+   "s": 0.182,
+   "jitter": -0.112,
+   "held": 0.317,
+   "fam_G2": -0.848,
+   "fam_U": 0.137
+  }
+ },
+ "retest": {
+  "R1": [
+   0.778,
+   9
+  ],
+  "R2": [
+   0.778,
+   9
+  ],
+  "R3": [
+   1.0,
+   9
+  ],
+  "R4": [
+   0.778,
+   9
+  ]
+ },
+ "n_common_pairs": 91,
+ "cohen_pairs": {
+  "R1-R2": 0.214,
+  "R1-R3": 0.327,
+  "R1-R4": 0.193,
+  "R2-R3": 0.404,
+  "R2-R4": 0.186,
+  "R3-R4": 0.294
+ },
+ "cohen_mean": 0.27,
+ "fleiss": 0.266,
+ "top1_pairwise_agreement": 0.5,
+ "top1_majority_by_clip": {
+  "big1_lum_flash": {
+   "top": "G2",
+   "votes": 3
+  },
+  "big1_red_flash": {
+   "top": "G2",
+   "votes": 3
+  },
+  "big1_lum_ext": {
+   "top": "G2",
+   "votes": 3
+  },
+  "big1_red_ext": {
+   "top": "G2",
+   "votes": 4
+  },
+  "big1_intersection": {
+   "top": "v1",
+   "votes": 3
+  },
+  "big1_pattern": {
+   "top": "G2",
+   "votes": 3
+  },
+  "kaya_1": {
+   "top": "Uh",
+   "votes": 2
+  },
+  "kaya_3": {
+   "top": "H+U",
+   "votes": 3
+  },
+  "kaya_4": {
+   "top": "v1",
+   "votes": 3
+  },
+  "kaya_5": {
+   "top": "Uh",
+   "votes": 3
+  },
+  "kaya_6": {
+   "top": "Uh",
+   "votes": 3
+  },
+  "kaya_7": {
+   "top": "v1",
+   "votes": 2
+  },
+  "kaya_9": {
+   "top": "v1",
+   "votes": 2
+  },
+  "kaya_11": {
+   "top": "v1",
+   "votes": 3
+  },
+  "kaya_12": {
+   "top": "Uh",
+   "votes": 2
+  },
+  "kaya_13": {
+   "top": "Uh",
+   "votes": 3
+  },
+  "kaya_14": {
+   "top": "v1+U",
+   "votes": 3
+  },
+  "kaya_17": {
+   "top": "U",
+   "votes": 2
+  },
+  "kaya_18": {
+   "top": "Uh",
+   "votes": 3
+  },
+  "kaya_19": {
+   "top": "v1+H+U",
+   "votes": 4
+  },
+  "kaya_21": {
+   "top": "Uh",
+   "votes": 4
+  },
+  "kaya_22": {
+   "top": "v1",
+   "votes": 2
+  }
+ },
+ "win_rate_pooled": {
+  "U·고정": [
+   0.772,
+   151
+  ],
+  "v1": [
+   0.565,
+   168
+  ],
+  "U": [
+   0.5,
+   99
+  ],
+  "G2·고정": [
+   0.375,
+   156
+  ],
+  "G2": [
+   0.297,
+   160
+  ]
+ },
+ "prereg_verdict_ml2": "ML ② 의미 있음",
+ "stable_for_playback": {
+  "retest>=0.7_all": true,
+  "kappa>=0.4": false,
+  "top1>=0.7": false,
+  "all": false
+ }
+}
