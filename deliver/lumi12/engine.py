@@ -27,6 +27,7 @@ if str(ROOT) not in sys.path:
 LABELS = ("휘도 플래시", "교집합", "빠른 장면 전환", "적색 플래시", "휘도 연장", "적색 연장", "정적 공간 패턴", "동적 공간 패턴")
 V1_FLASHY = ("휘도 플래시", "적색 플래시", "휘도 연장", "적색 연장", "교집합", "빠른 장면 전환")
 CHUNK_S, MAX_W = 20.0, 640
+MASK_CPD_LO = 0.15        # 감광 마스크에만 쓰는 무늬 공간주파수 하한(12-02 사용자 결정 '나': 판정 하한은 1 그대로 — 하한 제거 판정은 일상 영상 오탐 83/296)
 PATTERN_CPD_LO = 1.0                                                     # 1–10 cpd 유지(하한 제거는 일상 영상 오탐 83/296 — checks/judge/pattern_configs.md)
 PERCENTS = list(range(10, 91, 10))
 
@@ -80,14 +81,14 @@ def _dilate(mask, k):
     return (cs[np.minimum(T, i + k + 1)] - cs[np.maximum(0, i - k)]) > 0
 
 
-def _g2(x, fps, f1, f2, pm, G, sig_unused=None):
+def _g2(x, fps, f1, f2, pm, G, sig_unused=None, hazard_any=False, hazard_frames=None):
     """G2 픽셀 마스크(감광 비교 1·2 단계와 같은 정의): 위험 창에서 화면 전이와 같은 방향으로 전이했고 픽셀 자신이 1 초에 4 번
     (연장 구간 2 번) 이상 전이한 픽셀 ±0.25 초 · 패턴은 줄무늬 픽셀 · 채운 뒤 바깥만 부드럽게."""
     import cv2
     import numpy as np
     import torch
     from lumi_judge import grid_flash as GF
-    from lumi_judge.grid_pattern import pixels_per_degree, VIEW_DEFAULT
+    from lumi_judge.grid_pattern import pixels_per_degree, VIEW_DEFAULT, GridPatternJudge
     from lumi_synth.measure import extended_flash
     T, h, w = x.shape[:3]
     ppd = float(pixels_per_degree(w, h, 0.0, VIEW_DEFAULT))
@@ -119,13 +120,16 @@ def _g2(x, fps, f1, f2, pm, G, sig_unused=None):
     lum = GF.luminance_cd(xt)
     M = flash_mask(GF.pixel_transitions(lum), f1)
     R = flash_mask(GF.red_transitions(xt)[0], f2)
-    if pm["p1"] or pm["p2"]:
+    if pm["p1"] or pm["p2"] or hazard_any:                                    # 무늬 마스크: 패턴 위험이 없어도 이 조각에 위험이 있으면 만듦(12-02)
+        Gm = GridPatternJudge(h, w, cpd_lo=MASK_CPD_LO)                         # 마스크 전용 — 굵은 무늬(0.15 cpd~)까지. 판정은 G(1–10 cpd) 그대로
+        hz = None if hazard_frames is None else _dilate(np.asarray(hazard_frames, bool)[:T], max(1, int(round(0.5 * fps))))
         step = max(1, int(round(0.25 * fps))); last = None
         for t in range(T):
             if t % step == 0:
-                b = G.frame(lum[t], maps=True, area_min=0.25)
-                last = b.get("mask") if b.get("is_pat") else None
-            if last is not None:
+                b = Gm.frame(lum[t], maps=True, area_min=0.25)
+                ma = b.get("mask_all")                                          # 확인을 통과한 모든 무늬 영역(12-02) — 가장 큰 한 영역만 쓰면 이어진 무늬가 빠짐
+                last = ma if ma is not None and ma.any() else (b.get("mask") if b.get("is_pat") else None)
+            if last is not None and (hz is None or hz[t]):                         # 위험 프레임(±0.5 초) 안에서만 — 무늬가 영상 내내 있으면 마스크가 계속 켜지는 문제(12-02)
                 M[t] = np.maximum(M[t], last.astype(np.float32))
     del xt, lum; torch.cuda.empty_cache()
     kc = max(1, int(round(0.3 * ppd))) | 1; kd = max(1, int(round(0.15 * ppd))) | 1
@@ -169,7 +173,7 @@ def analyze(path, fps, hazard_labels, device, *, masks=False, on_chunk=None, ran
     from lumi_judge.grid_motion import judge_pattern_motion
     from lumi_synth.measure import extended_flash
     JP.SKIP_PATTERN = True                                                      # B2 는 깜빡임·장면 전환만(패턴은 G)
-    lab = {l: [] for l in LABELS}; flashy = []; U = []; RED = []; T = 0; size = None; starts = []; PIC = None
+    lab = {l: [] for l in LABELS}; flashy = []; U = []; RED = []; T = 0; size = None; starts = []; PIC = None; CUTS = []
     for a0, x in _read_chunks(path, fps, ranges):
         n, h, w = x.shape[:3]; size = (w, h); T += n; starts.append((a0, n))
         f1 = GF.judge_luminance(x, fps, device=device); f2 = GF.judge_red(x, fps, device=device)
@@ -214,11 +218,17 @@ def analyze(path, fps, hazard_labels, device, *, masks=False, on_chunk=None, ran
             if r.weight_masks_u8 is not None:
                 for t in range(n):
                     V[t] = cv2.resize(np.asarray(r.weight_masks_u8[t]), (ww, hh), interpolation=cv2.INTER_AREA)
-            M, Rm = _g2(x, fps, f1, f2, pm, G)
+            hzf = fl.copy()
+            for l in hazard_labels:
+                hzf |= cur[l]
+            M, Rm = _g2(x, fps, f1, f2, pm, G, hazard_any=bool(hzf.any()), hazard_frames=hzf)
             sc = cur["빠른 장면 전환"]
             H = np.stack([cv2.resize((M[t] * 255).astype(np.uint8), (ww, hh), interpolation=cv2.INTER_AREA) for t in range(n)])
             H = np.maximum(H, np.where(sc[:, None, None], V, 0).astype(np.uint8))
             U.append(np.maximum(V, H))
+            small = np.stack([cv2.resize(cv2.cvtColor(f_, cv2.COLOR_BGR2GRAY), (64, 36), interpolation=cv2.INTER_AREA) for f_ in x]).astype(np.float32)
+            cut = np.r_[False, np.abs(np.diff(small, axis=0)).mean((1, 2)) > 35.0]   # 장면 컷(64×36 회색 평균 차 > 35)
+            CUTS.append(cut)
             pic = cv2.resize((x.max(axis=(0, 3)) > 16).astype(np.uint8), (ww, hh), interpolation=cv2.INTER_NEAREST).astype(bool)
             PIC = pic if PIC is None else (PIC | pic)
             RED.append(np.stack([cv2.resize((Rm[t] * 255).astype(np.uint8), (ww, hh), interpolation=cv2.INTER_AREA) for t in range(n)]))
@@ -237,7 +247,7 @@ def analyze(path, fps, hazard_labels, device, *, masks=False, on_chunk=None, ran
     out = {"labels": {l: np.concatenate(v) if v else np.zeros(0, bool) for l, v in lab.items()},
            "v1_flashy": np.concatenate(flashy) if flashy else np.zeros(0, bool), "T": T, "size": size}
     if masks:
-        out["mask"] = np.concatenate(U); out["red"] = np.concatenate(RED); out["picture"] = PIC
+        out["mask"] = np.concatenate(U); out["red"] = np.concatenate(RED); out["picture"] = PIC; out["cuts"] = np.concatenate(CUTS) if CUTS else np.zeros(T, bool)
     return out
 
 
@@ -249,13 +259,13 @@ def hold(M8, fps, sec=0.5):
     return out
 
 
-FULL_FRAME_FRAC = 0.5      # 구간 안 한 순간에 동시에 위험한 그림 비율(중앙값)이 이 이상이면 그 구간은 화면 전체를 고르게 감광(구현 선택, 12-01)
+FULL_FRAME_FRAC = 0.6      # 구간 안 한 순간에 동시에 위험한 그림 비율(중앙값)이 이 이상이면 그 구간은 화면 전체를 고르게 감광(구현 선택, 12-01)
 
 
-def regularize(M8, R8, fps, picture, full_frac=None, need=None):
+def regularize(M8, R8, fps, picture, full_frac=None, need=None, cuts=None):
     """1.2.1 (12-01, 사용자 확인 후): 픽셀 마스크는 화면 대부분이 위험할 때 얼룩을 만들고, 일부만 어둡게 해 '면적'을 25 % 아래로
     떨어뜨려 통과하는(깜빡임은 남는) 문제가 있음 → 위험 구간(0.5 초 이내 간격은 합침)마다 마스크를 정리한다.
-      · 구간 안 한 순간에 동시에 위험한 그림 비율(중앙값)이 50 % 이상 → 그 구간은 그림 영역 전체를 고르게(앞뒤 램프 유지)
+      · 구간 안 한 순간에 동시에 위험한 그림 비율(중앙값)이 60 % 이상 → 그 구간은 그림 영역 전체를 고르게(앞뒤 램프 유지)
       · 아니면 합집합을 닫고 구멍을 메운 한 덩어리를 구간 내내 같은 모양으로, 가장자리 0.4° 부드럽게
     세기 램프는 원래 마스크의 프레임별 최대값을 따름. 반환 (M8, R8, 구간 정보)."""
     import cv2
@@ -289,19 +299,24 @@ def regularize(M8, R8, fps, picture, full_frac=None, need=None):
                 shape = pic.astype(np.float32)
                 mode = "전체"
             else:
-                fr_ = [t for t in range(a0, a1) if A[t].any()]
-                freq = np.mean([(A[t] > 64) for t in fr_], 0) if fr_ else un.astype(float)
-                core_ = freq >= 0.3                                             # 구간 프레임의 30 % 이상에서 위험했던 픽셀(합집합은 가장자리 퍼짐으로 화면 전체가 됨)
-                m = cv2.morphologyEx(core_.astype(np.uint8), cv2.MORPH_CLOSE, ker)
-                hh_, ww_ = m.shape
-                ff = np.pad(m, 1)                                              # 테두리에 0 여백 → 바깥은 항상 (0,0) 에서 이어짐
-                flood = np.zeros((hh_ + 4, ww_ + 4), np.uint8); cv2.floodFill(ff, flood, (0, 0), 1)
-                m = (m | (1 - ff[1:-1, 1:-1])).astype(np.float32)             # 구멍 메우기(바깥과 안 이어진 0 만 메움)
-                shape = np.maximum(cv2.GaussianBlur(m, (0, 0), sig), m)
+                shape = None                                                    # 영역: 프레임마다 앞뒤 0.25 초 창(같은 장면 안)의 위험을 채운 모양(12-02 — 고정 모양은 움직이는 무늬·장면 전환을 못 따라감)
                 mode = "영역"
             info.append({"start": round(a0 / fps, 2), "end": round(a1 / fps, 2), "coverage": round(cov, 3), "mode": mode})
+            hw_ = max(1, int(round(0.25 * fps)))
+            shot = np.cumsum(cuts[:T]) if cuts is not None else np.zeros(T, int)
             for t in range(a0, a1):
-                out[t] = np.clip(shape * 255 * max(env[t], 1e-3 if env[t] > 0 else 0), 0, 255).astype(np.uint8)
+                if shape is not None:
+                    sh = shape
+                else:
+                    lo_, hi_ = max(a0, t - hw_), min(a1, t + hw_ + 1)
+                    ids = [u for u in range(lo_, hi_) if shot[u] == shot[t]]
+                    m = (A[ids] > 64).any(0).astype(np.uint8)
+                    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, ker)
+                    hh_, ww_ = m.shape
+                    ff = np.pad(m, 1); flood = np.zeros((hh_ + 4, ww_ + 4), np.uint8); cv2.floodFill(ff, flood, (0, 0), 1)
+                    m = (m | (1 - ff[1:-1, 1:-1])).astype(np.float32)          # 구멍 메우기(테두리 여백 → 바깥은 메우지 않음)
+                    sh = np.maximum(cv2.GaussianBlur(m, (0, 0), sig), m)
+                out[t] = np.clip(sh * 255 * max(env[t], 1e-3 if env[t] > 0 else 0), 0, 255).astype(np.uint8)
             # 구간 안에서 원래 마스크가 0 인 프레임(사이 간격)은 앞뒤 세기로 이어 줌
             for t in range(a0, a1):
                 if env[t] == 0:
@@ -344,17 +359,16 @@ def passes(res, hazard_labels):
     return not any(res["labels"][l].any() for l in hazard_labels) and not res["v1_flashy"].any()
 
 
-RED_DESAT_PER_PERCENT = 2.0   # 적색 채도 낮추기 세기 = min(1, 2 × 감광률) — 감광 10 %→채도 20 % 감소, 50 % 이상→무채색(구현 선택, 12-02)
+RED_TARGET_RATIO = 0.75   # 포화 빨강(선형 R/(R+G+B) ≥ 0.8, WCAG·ITU 적색 정의)만 이 비율까지 필요한 만큼 채도를 낮춤 — 빨강은 남김(12-02 사용자 확인: 완전 무채색은 오히려 어색)
 
 
 def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_frame=None):
-    """선형광에서 ① 적색 위험 영역은 **밝기를 유지한 채 채도를 낮추고**(1.2.1, 12-02 — 포화 적색 R/(R+G+B) ≥ 0.8 자체를 없앰)
+    """선형광에서 ① 적색 위험 영역의 **포화 빨강만** 밝기를 유지한 채 빨강 비율 0.75 까지 채도를 낮추고(1.2.1, 12-02)
     ② 감광 마스크 영역은 밝기를 곱해 낮춘다. 이전(1.2)의 '빨강 채널 추가 감광'은 빨강을 검붉게만 만들어 채도가 남았음."""
     import cv2
     import numpy as np
     from lumi_judge.mask_ops import upsample_weight_mask
     s = 1.0 - percent / 100.0
-    d = min(1.0, RED_DESAT_PER_PERCENT * percent / 100.0)
     v = np.arange(256, dtype=np.float32) / 255
     to_lin = np.where(v <= .04045, v / 12.92, ((v + .055) / 1.055) ** 2.4).astype(np.float32)
     cap = cv2.VideoCapture(str(source))
@@ -370,8 +384,13 @@ def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_fra
                     L = to_lin[frame]                                           # BGR 선형광
                     if R8[t].any():
                         wr = upsample_weight_mask(R8[t], target_width=w, target_height=h)
-                        Y = (0.0722 * L[..., 0] + 0.7152 * L[..., 1] + 0.2126 * L[..., 2])[..., None]
-                        L = Y + (L - Y) * (1.0 - d * wr)[..., None]            # 밝기 유지, 채도만 낮춤
+                        Y = 0.0722 * L[..., 0] + 0.7152 * L[..., 1] + 0.2126 * L[..., 2]
+                        S = L.sum(-1); Rl = L[..., 2]; t_ = RED_TARGET_RATIO
+                        den = (Rl - Y) - t_ * (S - 3 * Y)
+                        k = np.where((Rl > (0.8 - 1e-6) * S) & (np.abs(den) > 1e-9), (3 * t_ * Y - Y) / np.where(np.abs(den) > 1e-9, den, 1), 1.0)
+                        k = np.clip(k, 0.0, 1.0)                                # 남길 채도 비율: 포화 빨강만 0.75 까지 — 나머지 픽셀은 1(그대로)
+                        k = 1.0 - wr * (1.0 - k)
+                        L = Y[..., None] + (L - Y[..., None]) * k[..., None]   # 밝기 유지
                     if M8[t].any():
                         wm = upsample_weight_mask(M8[t], target_width=w, target_height=h)
                         L = L * (1.0 - wm * (1.0 - s))[..., None]
@@ -424,8 +443,8 @@ def process_lumi12(source, destination, analysis_mode, hazard_types, *, report, 
     need = orig["v1_flashy"].copy()
     for l in labels:
         need |= orig["labels"][l]
-    Mr, Rr, reg_info = regularize(orig["mask"], orig["red"], fps, orig.get("picture"), need=need)
-    Mf, Rf, _ = regularize(orig["mask"], orig["red"], fps, orig.get("picture"), full_frac=0.0, need=need)
+    Mr, Rr, reg_info = regularize(orig["mask"], orig["red"], fps, orig.get("picture"), need=need, cuts=orig.get("cuts"))
+    Mf, Rf, _ = regularize(orig["mask"], orig["red"], fps, orig.get("picture"), full_frac=0.0, need=need, cuts=orig.get("cuts"))
     families = [("구간 정리", Mr, Rr), ("구간 전체 화면", Mf, Rf)]               # 둘 다 실패하면 감광본 없음(위험 구간만 알림)
     has_mask = bool(orig["mask"].any() or orig["red"].any())
 

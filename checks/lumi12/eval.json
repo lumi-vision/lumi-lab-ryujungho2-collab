@@ -1,7 +1,7 @@
 [
  {
   "id": "big1_lum_flash",
-  "sec": 27.9,
+  "sec": 26.9,
   "regularize": {
    "regions": [
     {
@@ -29,26 +29,26 @@
   "frames_src": 192,
   "frames_out": 192,
   "dimmed_frames_pct": 46.9,
-  "picture_dimmed_median_pct": 47.7,
+  "picture_dimmed_median_pct": 46.8,
   "dimmed_outside_segments_pct": 0.0,
   "color_BGR": [
-   0.268,
-   0.293,
+   0.267,
+   0.292,
    0.284
   ],
-  "precision_pct": 96.0,
-  "recall_pct": 99.8
+  "precision_pct": 81.7,
+  "recall_pct": 99.5
  },
  {
   "id": "big1_red_flash",
-  "sec": 24.4,
+  "sec": 31.5,
   "regularize": {
    "regions": [
     {
-     "start": 4.29,
-     "end": 6.83,
-     "coverage": 0.579,
-     "mode": "전체"
+     "start": 3.88,
+     "end": 7.25,
+     "coverage": 0.545,
+     "mode": "영역"
     }
    ],
    "family": "구간 정리"
@@ -67,20 +67,20 @@
   ],
   "frames_src": 192,
   "frames_out": 192,
-  "dimmed_frames_pct": 42.2,
-  "picture_dimmed_median_pct": 100.0,
-  "dimmed_outside_segments_pct": 19.8,
+  "dimmed_frames_pct": 47.4,
+  "picture_dimmed_median_pct": 58.0,
+  "dimmed_outside_segments_pct": 18.7,
   "color_BGR": [
-   0.092,
-   0.095,
-   0.095
+   0.15,
+   0.137,
+   0.096
   ],
-  "precision_pct": 55.3,
+  "precision_pct": 93.0,
   "recall_pct": 100.0
  },
  {
   "id": "big1_lum_ext",
-  "sec": 31.2,
+  "sec": 34.5,
   "regularize": {
    "regions": [
     {
@@ -119,14 +119,14 @@
  },
  {
   "id": "big1_red_ext",
-  "sec": 43.3,
+  "sec": 62.9,
   "regularize": {
    "regions": [
     {
      "start": 0.0,
      "end": 8.0,
-     "coverage": 0.528,
-     "mode": "전체"
+     "coverage": 0.53,
+     "mode": "영역"
     },
     {
      "start": 0.0,
@@ -155,21 +155,21 @@
   ],
   "frames_src": 192,
   "frames_out": 192,
-  "dimmed_frames_pct": 100.0,
-  "picture_dimmed_median_pct": 5.3,
+  "dimmed_frames_pct": 92.7,
+  "picture_dimmed_median_pct": 4.2,
   "dimmed_outside_segments_pct": 0.0,
   "color_BGR": null,
-  "precision_pct": 98.1,
-  "recall_pct": 44.0
+  "precision_pct": 99.4,
+  "recall_pct": 44.2
  },
  {
   "id": "big1_scene",
-  "sec": 23.5,
+  "sec": 32.6,
   "regularize": {
    "regions": [
     {
-     "start": 4.33,
-     "end": 7.71,
+     "start": 4.08,
+     "end": 7.92,
      "coverage": 1.0,
      "mode": "전체"
     }
@@ -191,20 +191,20 @@
   ],
   "frames_src": 192,
   "frames_out": 192,
-  "dimmed_frames_pct": 45.8,
+  "dimmed_frames_pct": 49.0,
   "picture_dimmed_median_pct": 100.0,
   "dimmed_outside_segments_pct": 0.0,
   "color_BGR": [
    0.182,
-   0.19,
-   0.187
+   0.189,
+   0.186
   ],
   "precision_pct": 100.0,
   "recall_pct": 100.0
  },
  {
   "id": "big1_intersection",
-  "sec": 24.5,
+  "sec": 24.0,
   "regularize": {
    "regions": [
     {
@@ -244,14 +244,14 @@
  },
  {
   "id": "big1_pattern",
-  "sec": 31.1,
+  "sec": 27.4,
   "regularize": {
    "regions": [
     {
      "start": 0.5,
      "end": 3.92,
      "coverage": 0.562,
-     "mode": "전체"
+     "mode": "영역"
     }
    ],
    "family": "구간 정리"
@@ -272,20 +272,20 @@
   ],
   "frames_src": 192,
   "frames_out": 192,
-  "dimmed_frames_pct": 43.8,
-  "picture_dimmed_median_pct": 99.8,
+  "dimmed_frames_pct": 43.2,
+  "picture_dimmed_median_pct": 58.1,
   "dimmed_outside_segments_pct": 2.4,
   "color_BGR": [
-   0.369,
-   0.381,
-   0.374
+   0.374,
+   0.385,
+   0.378
   ],
-  "precision_pct": 57.3,
-  "recall_pct": 100.0
+  "precision_pct": 91.1,
+  "recall_pct": 99.2
  },
  {
   "id": "kaya_1",
-  "sec": 242.6,
+  "sec": 260.2,
   "regularize": {
    "regions": [
     {
@@ -322,14 +322,14 @@
  },
  {
   "id": "kaya_3",
-  "sec": 68.6,
+  "sec": 69.7,
   "regularize": {
    "regions": [
     {
      "start": 9.84,
-     "end": 11.64,
-     "coverage": 0.657,
-     "mode": "전체"
+     "end": 11.93,
+     "coverage": 0.575,
+     "mode": "영역"
     }
    ],
    "family": "구간 정리"
@@ -351,18 +351,18 @@
   ],
   "frames_src": 342,
   "frames_out": 342,
-  "dimmed_frames_pct": 17.5,
-  "picture_dimmed_median_pct": 8.5,
-  "dimmed_outside_segments_pct": 36.7,
+  "dimmed_frames_pct": 18.7,
+  "picture_dimmed_median_pct": 12.3,
+  "dimmed_outside_segments_pct": 34.4,
   "color_BGR": [
-   0.772,
-   0.782,
-   0.77
+   0.77,
+   0.78,
+   0.768
   ]
  },
  {
   "id": "kaya_4",
-  "sec": 102.7,
+  "sec": 131.0,
   "regularize": {
    "regions": [
     {
@@ -404,7 +404,7 @@
  },
  {
   "id": "kaya_5",
-  "sec": 0.5,
+  "sec": 0.6,
   "regularize": null,
   "kind": null,
   "error": "B2는 고정 프레임률 영상을 지원합니다.",
@@ -413,38 +413,26 @@
  },
  {
   "id": "kaya_6",
-  "sec": 87.4,
+  "sec": 150.5,
   "regularize": {
    "regions": [
     {
      "start": 0.25,
-     "end": 5.96,
-     "coverage": 0.77,
+     "end": 6.17,
+     "coverage": 0.831,
      "mode": "전체"
     },
     {
-     "start": 8.59,
-     "end": 9.18,
-     "coverage": 0.523,
+     "start": 14.85,
+     "end": 23.06,
+     "coverage": 0.623,
      "mode": "전체"
     },
     {
-     "start": 15.27,
-     "end": 17.06,
-     "coverage": 1.0,
+     "start": 26.61,
+     "end": 28.86,
+     "coverage": 0.947,
      "mode": "전체"
-    },
-    {
-     "start": 18.27,
-     "end": 23.69,
-     "coverage": 0.825,
-     "mode": "전체"
-    },
-    {
-     "start": 26.86,
-     "end": 28.82,
-     "coverage": 0.346,
-     "mode": "영역"
     }
    ],
    "family": "구간 정리"
@@ -493,24 +481,24 @@
   ],
   "frames_src": 692,
   "frames_out": 692,
-  "dimmed_frames_pct": 73.4,
+  "dimmed_frames_pct": 75.1,
   "picture_dimmed_median_pct": 100.0,
-  "dimmed_outside_segments_pct": 31.1,
+  "dimmed_outside_segments_pct": 29.8,
   "color_BGR": [
    0.091,
    0.097,
-   0.093
+   0.092
   ]
  },
  {
   "id": "kaya_7",
-  "sec": 72.9,
+  "sec": 114.3,
   "regularize": {
    "regions": [
     {
      "start": 2.29,
-     "end": 12.38,
-     "coverage": 0.987,
+     "end": 12.67,
+     "coverage": 0.951,
      "mode": "전체"
     }
    ],
@@ -541,30 +529,30 @@
   ],
   "frames_src": 332,
   "frames_out": 332,
-  "dimmed_frames_pct": 72.6,
+  "dimmed_frames_pct": 74.7,
   "picture_dimmed_median_pct": 99.4,
-  "dimmed_outside_segments_pct": 0.0,
+  "dimmed_outside_segments_pct": 0.4,
   "color_BGR": [
-   0.472,
+   0.473,
    0.483,
    0.483
   ]
  },
  {
   "id": "kaya_9",
-  "sec": 37.2,
+  "sec": 53.5,
   "regularize": {
    "regions": [
     {
      "start": 7.53,
-     "end": 13.73,
-     "coverage": 1.0,
+     "end": 14.03,
+     "coverage": 0.936,
      "mode": "전체"
     },
     {
-     "start": 15.7,
+     "start": 15.3,
      "end": 17.83,
-     "coverage": 0.875,
+     "coverage": 0.7,
      "mode": "전체"
     },
     {
@@ -607,30 +595,30 @@
   ],
   "frames_src": 579,
   "frames_out": 579,
-  "dimmed_frames_pct": 43.2,
+  "dimmed_frames_pct": 46.8,
   "picture_dimmed_median_pct": 100.0,
-  "dimmed_outside_segments_pct": 0.4,
+  "dimmed_outside_segments_pct": 2.6,
   "color_BGR": [
-   0.377,
+   0.378,
    0.387,
-   0.379
+   0.38
   ]
  },
  {
   "id": "kaya_11",
-  "sec": 103.1,
+  "sec": 136.5,
   "regularize": {
    "regions": [
     {
-     "start": 1.67,
+     "start": 1.25,
      "end": 7.25,
-     "coverage": 0.912,
+     "coverage": 0.916,
      "mode": "전체"
     },
     {
      "start": 24.75,
-     "end": 27.5,
-     "coverage": 0.722,
+     "end": 27.92,
+     "coverage": 0.692,
      "mode": "전체"
     },
     {
@@ -671,18 +659,18 @@
   ],
   "frames_src": 673,
   "frames_out": 673,
-  "dimmed_frames_pct": 31.5,
+  "dimmed_frames_pct": 34.2,
   "picture_dimmed_median_pct": 100.0,
-  "dimmed_outside_segments_pct": 8.5,
+  "dimmed_outside_segments_pct": 10.9,
   "color_BGR": [
-   0.086,
-   0.091,
+   0.087,
+   0.093,
    0.093
   ]
  },
  {
   "id": "kaya_12",
-  "sec": 0.5,
+  "sec": 0.6,
   "regularize": null,
   "kind": null,
   "error": "B2는 고정 프레임률 영상을 지원합니다.",
@@ -700,11 +688,11 @@
  },
  {
   "id": "kaya_14",
-  "sec": 54.1,
+  "sec": 65.7,
   "regularize": {
    "regions": [
     {
-     "start": 5.42,
+     "start": 5.34,
      "end": 7.59,
      "coverage": 1.0,
      "mode": "전체"
@@ -726,7 +714,7 @@
   ],
   "frames_src": 455,
   "frames_out": 455,
-  "dimmed_frames_pct": 11.4,
+  "dimmed_frames_pct": 11.9,
   "picture_dimmed_median_pct": 99.9,
   "dimmed_outside_segments_pct": 0.0,
   "color_BGR": [
@@ -737,25 +725,19 @@
  },
  {
   "id": "kaya_16",
-  "sec": 90.6,
+  "sec": 120.1,
   "regularize": {
    "regions": [
     {
      "start": 7.54,
-     "end": 11.75,
-     "coverage": 0.79,
-     "mode": "전체"
-    },
-    {
-     "start": 12.33,
      "end": 15.96,
-     "coverage": 0.809,
+     "coverage": 0.792,
      "mode": "전체"
     },
     {
      "start": 16.58,
      "end": 20.25,
-     "coverage": 0.814,
+     "coverage": 0.815,
      "mode": "전체"
     }
    ],
@@ -801,9 +783,9 @@
   ],
   "frames_src": 520,
   "frames_out": 520,
-  "dimmed_frames_pct": 53.1,
+  "dimmed_frames_pct": 55.8,
   "picture_dimmed_median_pct": 99.7,
-  "dimmed_outside_segments_pct": 0.0,
+  "dimmed_outside_segments_pct": 0.3,
   "color_BGR": [
    0.283,
    0.289,
@@ -812,7 +794,7 @@
  },
  {
   "id": "kaya_17",
-  "sec": 99.9,
+  "sec": 124.6,
   "regularize": {
    "regions": [
     {
@@ -823,8 +805,8 @@
     },
     {
      "start": 10.62,
-     "end": 15.88,
-     "coverage": 0.84,
+     "end": 16.29,
+     "coverage": 0.832,
      "mode": "전체"
     },
     {
@@ -866,9 +848,9 @@
   ],
   "frames_src": 607,
   "frames_out": 607,
-  "dimmed_frames_pct": 34.1,
+  "dimmed_frames_pct": 35.7,
   "picture_dimmed_median_pct": 99.9,
-  "dimmed_outside_segments_pct": 0.0,
+  "dimmed_outside_segments_pct": 1.8,
   "color_BGR": [
    0.185,
    0.19,
@@ -886,24 +868,24 @@
  },
  {
   "id": "kaya_19",
-  "sec": 266.2,
+  "sec": 347.2,
   "regularize": {
    "regions": [
     {
-     "start": 6.39,
-     "end": 12.61,
+     "start": 5.95,
+     "end": 13.05,
      "coverage": 1.0,
      "mode": "전체"
     },
     {
-     "start": 15.56,
-     "end": 21.58,
-     "coverage": 1.0,
+     "start": 15.12,
+     "end": 22.02,
+     "coverage": 0.95,
      "mode": "전체"
     },
     {
-     "start": 23.31,
-     "end": 29.25,
+     "start": 22.86,
+     "end": 29.69,
      "coverage": 1.0,
      "mode": "전체"
     }
@@ -933,19 +915,19 @@
  },
  {
   "id": "kaya_20",
-  "sec": 235.2,
+  "sec": 339.8,
   "regularize": {
    "regions": [
     {
      "start": 0.0,
-     "end": 59.0,
-     "coverage": 0.924,
+     "end": 59.23,
+     "coverage": 0.958,
      "mode": "전체"
     },
     {
-     "start": 61.47,
+     "start": 61.2,
      "end": 79.17,
-     "coverage": 0.839,
+     "coverage": 0.844,
      "mode": "전체"
     },
     {
@@ -964,7 +946,7 @@
      "start": 67.33,
      "end": 71.77,
      "coverage": 0.587,
-     "mode": "전체"
+     "mode": "영역"
     }
    ],
    "family": "구간 정리"
@@ -1054,18 +1036,18 @@
   "color_BGR": [
    0.091,
    0.098,
-   0.09
+   0.089
   ]
  },
  {
   "id": "kaya_21",
-  "sec": 189.4,
+  "sec": 259.7,
   "regularize": {
    "regions": [
     {
-     "start": 7.0,
+     "start": 6.6,
      "end": 64.9,
-     "coverage": 0.978,
+     "coverage": 1.0,
      "mode": "전체"
     },
     {
@@ -1157,9 +1139,9 @@
   ],
   "frames_src": 1947,
   "frames_out": 1947,
-  "dimmed_frames_pct": 89.2,
+  "dimmed_frames_pct": 89.8,
   "picture_dimmed_median_pct": 100.0,
-  "dimmed_outside_segments_pct": 0.0,
+  "dimmed_outside_segments_pct": 0.5,
   "color_BGR": [
    0.091,
    0.095,
@@ -1168,7 +1150,7 @@
  },
  {
   "id": "kaya_22",
-  "sec": 51.7,
+  "sec": 64.2,
   "regularize": {
    "regions": [
     {

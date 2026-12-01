@@ -38,6 +38,9 @@ AREA_MIN, MIN_PAIRS = 0.40, 6
 # 1.2 (2026-11-30): 가장자리 씨앗 = '판단 불가' — 경로 길이 × 영역 주파수 < 6 주기(6 쌍을 담을 수 없음)인데 실패한 씨앗은 확인 비율의 분모에서 뺀다.
 # 근거: 11-26 seeds_sweep 에서 발견·기록한 결함(영역 가장자리 씨앗이 '줄무늬 아님'으로 세어져 면적이 체계적으로 깎임, JUDGE_V2.md). False 면 이전 동작.
 EDGE_SEEDS_UNJUDGEABLE = True
+# 감광 마스크용(12-02): maps=True 면 '판정에 쓰는 가장 큰 영역'과 별개로, 확인을 통과한 모든 무늬 영역(면적 ≥ 2 %, 쌍 ≥ 6, 확인 씨앗 ≥ 50 %)의 합집합을
+# best['mask_all'] 로 낸다. 판정(is_pat·area)은 바뀌지 않음 — kaya_6 에서 가장 큰 소용돌이 하나만 마스크에 들어가 양옆 무늬가 빠지던 문제.
+MASK_REGION_MIN, MASK_VERIFIED_MIN = 0.02, 0.5
 
 
 # 시청 조건 = (화면 대각선 인치, 시청 거리 cm). 영상이 그 대각선의 화면을 자기 가로세로 비율로 채운다고 본다(구현 선택).
@@ -264,7 +267,11 @@ class GridPatternJudge:
             for g, o in zip(self.subs, outs):
                 if maps and o["is_pat"]:
                     o["judge"] = g
-            return max(outs, key=lambda o: (o["is_pat"], o["area"]))
+            top = max(outs, key=lambda o: (o["is_pat"], o["area"]))
+            if maps:                                                            # 마스크용: 모든 대역의 확인된 무늬 영역 합집합(판정은 top 그대로)
+                ms = [o.get("mask_all") for o in outs if o.get("mask_all") is not None]
+                top["mask_all"] = None if not ms else np.logical_or.reduce(ms)
+            return top
         k, amp, th, cp = self.bank.respond(lum)
         cand = (2.0 * amp >= CAND_FRAC * pse.delta_lum_min_cd_m2)
         frac, th_c, f_c, coh = _cells(cand, th, cp, self.rows, self.cols)
@@ -275,6 +282,7 @@ class GridPatternJudge:
             return best
         cell_h, cell_w = self.h / self.rows, self.w / self.cols
         cand_np = cand.cpu().numpy(); amp_np = amp.cpu().numpy(); cp_np = cp.cpu().numpy()
+        mask_all = None
         for rid in range(n):
             cells = np.argwhere(lab == rid)
             if len(cells) == 0:
@@ -292,7 +300,7 @@ class GridPatternJudge:
                 reg_d[max(0, int((r - 1) * cell_h)):int((r + 2) * cell_h), max(0, int((c - 1) * cell_w)):int((c + 2) * cell_w)] = True
             pat = reg_d & cand_np & (amp_np >= HALF_AMP * a_core)
             area = float(pat.mean())
-            if area <= area_min:                                               # 면적 미달 영역은 확인 생략(판정 불변)
+            if area <= (min(area_min, MASK_REGION_MIN) if maps else area_min):   # 면적 미달 영역은 확인 생략(판정 불변; 마스크용이면 작은 영역도 확인)
                 continue
             # 씨앗 = 영역 칸 전체에서 고르게 뽑은 칸마다 그 칸의 줄무늬 픽셀 중 진폭 최대 점 (확인 비율이 면적의 치우치지 않은 추정이 되도록)
             seeds = []
@@ -349,9 +357,13 @@ class GridPatternJudge:
             area = area * verified
             dth = np.std([th_c[r, c] for r, c in cells])
             kind = "직선" if dth < 10 else "곡선·방사"
+            if maps and pairs >= MIN_PAIRS and verified >= MASK_VERIFIED_MIN:
+                mask_all = pat if mask_all is None else (mask_all | pat)
             if pairs >= MIN_PAIRS and area > area_min and area > best["area"]:
                 best = {"is_pat": True, "area": area, "pairs": pairs, "cpd": cpd, "kind": kind, "verified_seeds": f"{int((Pq >= MIN_PAIRS).sum())}/{len(Pq)}",
                         "cells": [[int(r), int(c)] for r, c in cells], "regions": best["regions"]}
                 if maps:
                     best.update(mask=pat, k_map=k, verified=verified)
+        if maps:
+            best["mask_all"] = mask_all
         return best
