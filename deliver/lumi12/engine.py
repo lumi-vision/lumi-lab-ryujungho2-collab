@@ -283,7 +283,7 @@ def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_fra
                 if not ok:
                     raise ValueError("감광 후보를 만들 때 원본 프레임을 읽을 수 없습니다.")
                 if percent and (M8[t].any() or R8[t].any()):
-                    frame = apply_partial_b2_dimming_bgr(frame, s, M8[t], s, np.maximum(M8[t], R8[t]))
+                    frame = apply_partial_b2_dimming_bgr(frame, s, M8[t], s, R8[t])   # 적색 추가 감광은 적색 마스크만(12-01 수정: 전체 마스크까지 넣어 빨강이 두 번 어두워져 청록으로 변색)
                 write_frame(frame)
     finally:
         cap.release()

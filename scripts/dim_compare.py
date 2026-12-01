@@ -186,7 +186,7 @@ def mask_g2(x, fps):
 
 def dim(x, M, R, s):
     out = np.empty_like(x)
-    mg = (M * 255).round().astype(np.uint8); mr = (np.maximum(M, R) * 255).round().astype(np.uint8)
+    mg = (M * 255).round().astype(np.uint8); mr = (R * 255).round().astype(np.uint8)   # 12-01 수정: 적색 마스크만(이전엔 전체 마스크 포함 → 빨강 이중 감광·청록 변색)
     for t in range(len(x)):
         out[t] = apply_partial_b2_dimming_bgr(x[t], s, mg[t], s, mr[t]) if (mg[t].any() or mr[t].any()) else x[t]
     return out
