@@ -1,0 +1,788 @@
+[
+ {
+  "id": "big1_lum_flash",
+  "sec": 22.5,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   70,
+   90
+  ],
+  "segments": [
+   [
+    0.58,
+    3.83,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 53.6,
+  "picture_dimmed_median_pct": 45.1,
+  "dimmed_outside_segments_pct": 4.9,
+  "color_BGR": [
+   0.282,
+   0.296,
+   0.29
+  ],
+  "precision_pct": 98.1,
+  "recall_pct": 99.5
+ },
+ {
+  "id": "big1_red_flash",
+  "sec": 21.6,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    4.54,
+    6.58,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 45.8,
+  "picture_dimmed_median_pct": 58.9,
+  "dimmed_outside_segments_pct": 15.9,
+  "color_BGR": [
+   0.121,
+   0.12,
+   0.099
+  ],
+  "precision_pct": 94.1,
+  "recall_pct": 100.0
+ },
+ {
+  "id": "big1_lum_ext",
+  "sec": 22.0,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    0.21,
+    8.0,
+    "휘도 연장"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 100.0,
+  "picture_dimmed_median_pct": 88.5,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": [
+   0.095,
+   0.103,
+   0.102
+  ],
+  "precision_pct": 98.5,
+  "recall_pct": 99.9
+ },
+ {
+  "id": "big1_red_ext",
+  "sec": 24.4,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   40,
+   50,
+   90
+  ],
+  "segments": [
+   [
+    0.0,
+    8.0,
+    "적색 연장"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 100.0,
+  "picture_dimmed_median_pct": 50.0,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": null,
+  "precision_pct": 99.4,
+  "recall_pct": 99.5
+ },
+ {
+  "id": "big1_scene",
+  "sec": 19.4,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    4.58,
+    7.46,
+    "빠른 장면 전환"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 51.6,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 4.0,
+  "color_BGR": [
+   0.182,
+   0.19,
+   0.186
+  ],
+  "precision_pct": 100.0,
+  "recall_pct": 100.0
+ },
+ {
+  "id": "big1_intersection",
+  "sec": 18.7,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    0.0,
+    2.88,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 40.6,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": [
+   0.161,
+   0.179,
+   0.161
+  ],
+  "precision_pct": 100.0,
+  "recall_pct": 87.7
+ },
+ {
+  "id": "big1_pattern",
+  "sec": 28.0,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   60,
+   70,
+   90
+  ],
+  "segments": [
+   [
+    0.75,
+    3.62,
+    "정적 공간 패턴"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 54.7,
+  "picture_dimmed_median_pct": 55.7,
+  "dimmed_outside_segments_pct": 11.4,
+  "color_BGR": [
+   0.377,
+   0.387,
+   0.38
+  ],
+  "precision_pct": 99.3,
+  "recall_pct": 96.9
+ },
+ {
+  "id": "kaya_1",
+  "sec": 187.8,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    0.0,
+    17.28,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 518,
+  "frames_out": 518,
+  "dimmed_frames_pct": 100.0,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": [
+   0.091,
+   0.098,
+   0.093
+  ]
+ },
+ {
+  "id": "kaya_3",
+  "sec": 60.7,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   20,
+   30,
+   50,
+   90
+  ],
+  "segments": [
+   [
+    10.22,
+    11.26,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 342,
+  "frames_out": 342,
+  "dimmed_frames_pct": 24.3,
+  "picture_dimmed_median_pct": 7.3,
+  "dimmed_outside_segments_pct": 44.6,
+  "color_BGR": [
+   0.773,
+   0.786,
+   0.773
+  ]
+ },
+ {
+  "id": "kaya_4",
+  "sec": 83.1,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    5.0,
+    18.73,
+    "휘도 플래시"
+   ],
+   [
+    16.64,
+    18.69,
+    "동적 공간 패턴"
+   ]
+  ],
+  "frames_src": 455,
+  "frames_out": 455,
+  "dimmed_frames_pct": 77.6,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 1.4,
+  "color_BGR": [
+   0.093,
+   0.095,
+   0.091
+  ]
+ },
+ {
+  "id": "kaya_5",
+  "sec": 0.5,
+  "kind": null,
+  "error": "B2는 고정 프레임률 영상을 지원합니다.",
+  "strengths": [],
+  "segments": []
+ },
+ {
+  "id": "kaya_6",
+  "sec": 87.7,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    0.5,
+    3.17,
+    "동적 공간 패턴"
+   ],
+   [
+    3.59,
+    5.59,
+    "휘도 플래시"
+   ],
+   [
+    4.0,
+    5.05,
+    "동적 공간 패턴"
+   ],
+   [
+    15.52,
+    16.81,
+    "동적 공간 패턴"
+   ],
+   [
+    18.52,
+    22.06,
+    "동적 공간 패턴"
+   ],
+   [
+    20.02,
+    22.4,
+    "휘도 플래시"
+   ],
+   [
+    27.28,
+    28.57,
+    "동적 공간 패턴"
+   ]
+  ],
+  "frames_src": 692,
+  "frames_out": 692,
+  "dimmed_frames_pct": 75.1,
+  "picture_dimmed_median_pct": 55.8,
+  "dimmed_outside_segments_pct": 32.7,
+  "color_BGR": [
+   0.189,
+   0.197,
+   0.196
+  ]
+ },
+ {
+  "id": "kaya_7",
+  "sec": 57.2,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   50,
+   90
+  ],
+  "segments": [
+   [
+    2.54,
+    8.67,
+    "휘도 플래시"
+   ],
+   [
+    9.75,
+    12.12,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 332,
+  "frames_out": 332,
+  "dimmed_frames_pct": 72.3,
+  "picture_dimmed_median_pct": 95.2,
+  "dimmed_outside_segments_pct": 0.4,
+  "color_BGR": [
+   0.477,
+   0.489,
+   0.487
+  ]
+ },
+ {
+  "id": "kaya_9",
+  "sec": 32.6,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    7.8,
+    13.4,
+    "적색 플래시"
+   ],
+   [
+    7.83,
+    13.4,
+    "교집합"
+   ],
+   [
+    7.83,
+    13.47,
+    "휘도 플래시"
+   ],
+   [
+    15.97,
+    17.5,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 579,
+  "frames_out": 579,
+  "dimmed_frames_pct": 49.6,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 4.9,
+  "color_BGR": [
+   0.239,
+   0.24,
+   0.191
+  ]
+ },
+ {
+  "id": "kaya_11",
+  "sec": 80.1,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    1.92,
+    7.0,
+    "휘도 플래시"
+   ],
+   [
+    2.29,
+    6.71,
+    "교집합"
+   ],
+   [
+    2.29,
+    6.71,
+    "적색 플래시"
+   ],
+   [
+    25.0,
+    27.25,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 673,
+  "frames_out": 673,
+  "dimmed_frames_pct": 31.4,
+  "picture_dimmed_median_pct": 99.2,
+  "dimmed_outside_segments_pct": 8.1,
+  "color_BGR": [
+   0.095,
+   0.097,
+   0.095
+  ]
+ },
+ {
+  "id": "kaya_12",
+  "sec": 0.5,
+  "kind": null,
+  "error": "B2는 고정 프레임률 영상을 지원합니다.",
+  "strengths": [],
+  "segments": []
+ },
+ {
+  "id": "kaya_13",
+  "sec": 0.5,
+  "kind": null,
+  "error": "B2는 고정 프레임률 영상을 지원합니다.",
+  "strengths": [],
+  "segments": []
+ },
+ {
+  "id": "kaya_14",
+  "sec": 48.6,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    5.71,
+    7.34,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 455,
+  "frames_out": 455,
+  "dimmed_frames_pct": 14.5,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 7.6,
+  "color_BGR": [
+   0.09,
+   0.094,
+   0.091
+  ]
+ },
+ {
+  "id": "kaya_16",
+  "sec": 80.6,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    13.5,
+    15.71,
+    "휘도 플래시"
+   ],
+   [
+    17.0,
+    20.0,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 520,
+  "frames_out": 520,
+  "dimmed_frames_pct": 61.7,
+  "picture_dimmed_median_pct": 99.9,
+  "dimmed_outside_segments_pct": 45.8,
+  "color_BGR": [
+   0.188,
+   0.193,
+   0.189
+  ]
+ },
+ {
+  "id": "kaya_17",
+  "sec": 87.5,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    10.88,
+    14.21,
+    "휘도 플래시"
+   ],
+   [
+    17.92,
+    19.42,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 607,
+  "frames_out": 607,
+  "dimmed_frames_pct": 42.3,
+  "picture_dimmed_median_pct": 99.5,
+  "dimmed_outside_segments_pct": 37.0,
+  "color_BGR": [
+   0.188,
+   0.191,
+   0.189
+  ]
+ },
+ {
+  "id": "kaya_18",
+  "sec": 0.6,
+  "kind": null,
+  "error": "B2는 고정 프레임률 영상을 지원합니다.",
+  "strengths": [],
+  "segments": []
+ },
+ {
+  "id": "kaya_19",
+  "sec": 198.4,
+  "kind": "detection",
+  "error": null,
+  "strengths": [],
+  "segments": [
+   [
+    6.64,
+    12.36,
+    "휘도 플래시"
+   ],
+   [
+    15.81,
+    21.32,
+    "휘도 플래시"
+   ],
+   [
+    23.56,
+    29.0,
+    "휘도 플래시"
+   ]
+  ]
+ },
+ {
+  "id": "kaya_20",
+  "sec": 210.0,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    0.0,
+    37.4,
+    "휘도 플래시"
+   ],
+   [
+    17.5,
+    19.73,
+    "동적 공간 패턴"
+   ],
+   [
+    18.0,
+    18.93,
+    "정적 공간 패턴"
+   ],
+   [
+    26.7,
+    27.73,
+    "동적 공간 패턴"
+   ],
+   [
+    30.3,
+    31.73,
+    "동적 공간 패턴"
+   ],
+   [
+    38.63,
+    58.57,
+    "휘도 플래시"
+   ],
+   [
+    38.73,
+    40.0,
+    "교집합"
+   ],
+   [
+    38.73,
+    40.0,
+    "적색 플래시"
+   ],
+   [
+    43.3,
+    49.67,
+    "교집합"
+   ],
+   [
+    43.3,
+    49.67,
+    "적색 플래시"
+   ],
+   [
+    61.87,
+    79.17,
+    "휘도 플래시"
+   ],
+   [
+    67.0,
+    72.1,
+    "교집합"
+   ],
+   [
+    67.0,
+    72.1,
+    "적색 플래시"
+   ]
+  ],
+  "frames_src": 2375,
+  "frames_out": 2375,
+  "dimmed_frames_pct": 100.0,
+  "picture_dimmed_median_pct": 99.9,
+  "dimmed_outside_segments_pct": 3.1,
+  "color_BGR": [
+   0.092,
+   0.098,
+   0.092
+  ]
+ },
+ {
+  "id": "kaya_21",
+  "sec": 166.5,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    7.37,
+    12.8,
+    "동적 공간 패턴"
+   ],
+   [
+    7.63,
+    12.67,
+    "빠른 장면 전환"
+   ],
+   [
+    9.87,
+    11.33,
+    "정적 공간 패턴"
+   ],
+   [
+    12.03,
+    37.97,
+    "휘도 플래시"
+   ],
+   [
+    30.5,
+    37.57,
+    "교집합"
+   ],
+   [
+    30.5,
+    37.57,
+    "적색 플래시"
+   ],
+   [
+    43.37,
+    51.87,
+    "휘도 플래시"
+   ],
+   [
+    52.7,
+    64.9,
+    "휘도 플래시"
+   ],
+   [
+    60.0,
+    64.9,
+    "교집합"
+   ],
+   [
+    60.0,
+    64.9,
+    "적색 플래시"
+   ]
+  ],
+  "frames_src": 1947,
+  "frames_out": 1947,
+  "dimmed_frames_pct": 89.9,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 8.0,
+  "color_BGR": [
+   0.091,
+   0.095,
+   0.092
+  ]
+ },
+ {
+  "id": "kaya_22",
+  "sec": 50.8,
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    32.24,
+    36.04,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 1060,
+  "frames_out": 1060,
+  "dimmed_frames_pct": 52.4,
+  "picture_dimmed_median_pct": 26.0,
+  "dimmed_outside_segments_pct": 80.5,
+  "color_BGR": [
+   0.954,
+   1.206,
+   1.56
+  ]
+ }
+]

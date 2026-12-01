@@ -1,0 +1,232 @@
+[
+ {
+  "id": "big1_lum_flash",
+  "sec": 26.3,
+  "regularize": {
+   "regions": [
+    {
+     "start": 0.33,
+     "end": 4.08,
+     "coverage": 0.452,
+     "mode": "영역"
+    }
+   ],
+   "family": "구간 정리"
+  },
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   70,
+   90
+  ],
+  "segments": [
+   [
+    0.58,
+    3.83,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 46.9,
+  "picture_dimmed_median_pct": 47.7,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": [
+   0.268,
+   0.293,
+   0.284
+  ],
+  "precision_pct": 96.0,
+  "recall_pct": 99.8
+ },
+ {
+  "id": "big1_red_ext",
+  "sec": 25.5,
+  "regularize": {
+   "regions": [
+    {
+     "start": 0.0,
+     "end": 8.0,
+     "coverage": 0.528,
+     "mode": "전체"
+    },
+    {
+     "start": 0.0,
+     "end": 8.0,
+     "coverage": 0.462,
+     "mode": "영역"
+    }
+   ],
+   "family": "구간 정리"
+  },
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   40,
+   50,
+   90
+  ],
+  "segments": [
+   [
+    0.0,
+    8.0,
+    "적색 연장"
+   ]
+  ],
+  "frames_src": 192,
+  "frames_out": 192,
+  "dimmed_frames_pct": 100.0,
+  "picture_dimmed_median_pct": 72.6,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": null,
+  "precision_pct": 70.1,
+  "recall_pct": 99.7
+ },
+ {
+  "id": "kaya_21",
+  "sec": 177.2,
+  "regularize": {
+   "regions": [
+    {
+     "start": 7.0,
+     "end": 64.9,
+     "coverage": 0.978,
+     "mode": "전체"
+    },
+    {
+     "start": 30.57,
+     "end": 37.5,
+     "coverage": 0.62,
+     "mode": "전체"
+    },
+    {
+     "start": 60.0,
+     "end": 64.9,
+     "coverage": 0.304,
+     "mode": "영역"
+    }
+   ],
+   "family": "구간 정리"
+  },
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   90
+  ],
+  "segments": [
+   [
+    7.37,
+    12.8,
+    "동적 공간 패턴"
+   ],
+   [
+    7.63,
+    12.67,
+    "빠른 장면 전환"
+   ],
+   [
+    9.87,
+    11.33,
+    "정적 공간 패턴"
+   ],
+   [
+    12.03,
+    37.97,
+    "휘도 플래시"
+   ],
+   [
+    30.5,
+    37.57,
+    "교집합"
+   ],
+   [
+    30.5,
+    37.57,
+    "적색 플래시"
+   ],
+   [
+    37.97,
+    40.0,
+    "깜빡임 (팀원 판정기 B2)"
+   ],
+   [
+    40.03,
+    43.37,
+    "깜빡임 (팀원 판정기 B2)"
+   ],
+   [
+    43.37,
+    51.87,
+    "휘도 플래시"
+   ],
+   [
+    51.87,
+    52.7,
+    "깜빡임 (팀원 판정기 B2)"
+   ],
+   [
+    52.7,
+    64.9,
+    "휘도 플래시"
+   ],
+   [
+    60.0,
+    64.9,
+    "교집합"
+   ],
+   [
+    60.0,
+    64.9,
+    "적색 플래시"
+   ]
+  ],
+  "frames_src": 1947,
+  "frames_out": 1947,
+  "dimmed_frames_pct": 89.2,
+  "picture_dimmed_median_pct": 100.0,
+  "dimmed_outside_segments_pct": 0.0,
+  "color_BGR": [
+   0.091,
+   0.095,
+   0.091
+  ]
+ },
+ {
+  "id": "kaya_22",
+  "sec": 52.4,
+  "regularize": {
+   "regions": [
+    {
+     "start": 31.99,
+     "end": 36.37,
+     "coverage": 0.488,
+     "mode": "영역"
+    }
+   ],
+   "family": "구간 정리"
+  },
+  "kind": "video",
+  "error": null,
+  "strengths": [
+   80,
+   90
+  ],
+  "segments": [
+   [
+    32.24,
+    36.04,
+    "휘도 플래시"
+   ]
+  ],
+  "frames_src": 1060,
+  "frames_out": 1060,
+  "dimmed_frames_pct": 52.2,
+  "picture_dimmed_median_pct": 26.0,
+  "dimmed_outside_segments_pct": 80.7,
+  "color_BGR": [
+   0.955,
+   1.208,
+   1.615
+  ]
+ }
+]

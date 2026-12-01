@@ -9,7 +9,7 @@
    ],
    "mask_area_pct": 13.59,
    "last_fail": {
-    "s": 0.5,
+    "s": 0.35,
     "G": [
      "휘도 플래시"
     ],
@@ -18,14 +18,14 @@
     ]
    },
    "passed": true,
-   "s": 0.35,
-   "dim_area_pct": 13.29,
-   "light_loss_pct": 23.96,
+   "s": 0.25,
+   "dim_area_pct": 12.72,
+   "light_loss_pct": 24.65,
    "mask_jitter": 0.509,
    "gt_recall_pct": 79.4,
-   "gt_precision_pct": 93.5,
-   "psnr_outside_db": 46.9,
-   "sec": 11.1
+   "gt_precision_pct": 94.7,
+   "psnr_outside_db": 48.3,
+   "sec": 13.9
   },
   "G": {
    "labels_before": [
@@ -33,7 +33,7 @@
    ],
    "mask_area_pct": 24.54,
    "last_fail": {
-    "s": 0.5,
+    "s": 0.35,
     "G": [
      "휘도 플래시"
     ],
@@ -42,14 +42,14 @@
     ]
    },
    "passed": true,
-   "s": 0.35,
-   "dim_area_pct": 24.27,
-   "light_loss_pct": 32.4,
+   "s": 0.25,
+   "dim_area_pct": 23.46,
+   "light_loss_pct": 33.16,
    "mask_jitter": 0.47,
    "gt_recall_pct": 100.0,
-   "gt_precision_pct": 87.7,
-   "psnr_outside_db": 37.8,
-   "sec": 11.2
+   "gt_precision_pct": 90.0,
+   "psnr_outside_db": 39.3,
+   "sec": 14.1
   },
   "G2": {
    "labels_before": [
@@ -57,7 +57,7 @@
    ],
    "mask_area_pct": 16.46,
    "last_fail": {
-    "s": 0.5,
+    "s": 0.35,
     "G": [
      "휘도 플래시"
     ],
@@ -66,14 +66,14 @@
     ]
    },
    "passed": true,
-   "s": 0.35,
-   "dim_area_pct": 16.44,
-   "light_loss_pct": 29.97,
+   "s": 0.25,
+   "dim_area_pct": 16.26,
+   "light_loss_pct": 30.89,
    "mask_jitter": 0.45,
-   "gt_recall_pct": 96.7,
-   "gt_precision_pct": 99.4,
-   "psnr_outside_db": 53.3,
-   "sec": 11.2
+   "gt_recall_pct": 96.3,
+   "gt_precision_pct": 99.6,
+   "psnr_outside_db": 54.2,
+   "sec": 14.4
   }
  },
  {
@@ -96,13 +96,13 @@
    },
    "passed": true,
    "s": 0.15,
-   "dim_area_pct": 13.99,
-   "light_loss_pct": 33.24,
+   "dim_area_pct": 13.97,
+   "light_loss_pct": 31.45,
    "mask_jitter": 0.612,
    "gt_recall_pct": 100.0,
-   "gt_precision_pct": 91.2,
-   "psnr_outside_db": 36.4,
-   "sec": 18.3
+   "gt_precision_pct": 91.3,
+   "psnr_outside_db": 37.1,
+   "sec": 17.1
   },
   "G": {
    "labels_before": [
@@ -120,13 +120,13 @@
    },
    "passed": true,
    "s": 0.15,
-   "dim_area_pct": 17.47,
-   "light_loss_pct": 36.0,
+   "dim_area_pct": 17.46,
+   "light_loss_pct": 34.09,
    "mask_jitter": 0.562,
    "gt_recall_pct": 100.0,
-   "gt_precision_pct": 93.2,
-   "psnr_outside_db": 44.4,
-   "sec": 19.1
+   "gt_precision_pct": 93.3,
+   "psnr_outside_db": 45.5,
+   "sec": 17.4
   },
   "G2": {
    "labels_before": [
@@ -144,13 +144,13 @@
    },
    "passed": true,
    "s": 0.15,
-   "dim_area_pct": 15.09,
-   "light_loss_pct": 35.18,
+   "dim_area_pct": 15.08,
+   "light_loss_pct": 33.37,
    "mask_jitter": 0.564,
    "gt_recall_pct": 100.0,
    "gt_precision_pct": 99.6,
-   "psnr_outside_db": 62.2,
-   "sec": 18.4
+   "psnr_outside_db": 63.4,
+   "sec": 17.7
   }
  },
  {
@@ -173,13 +173,13 @@
    },
    "passed": true,
    "s": 0.15,
-   "dim_area_pct": 72.36,
-   "light_loss_pct": 86.96,
+   "dim_area_pct": 70.98,
+   "light_loss_pct": 82.65,
    "mask_jitter": 0.569,
    "gt_recall_pct": 99.4,
-   "gt_precision_pct": 96.2,
-   "psnr_outside_db": 32.6,
-   "sec": 20.2
+   "gt_precision_pct": 97.3,
+   "psnr_outside_db": 34.7,
+   "sec": 20.4
   },
   "G": {
    "labels_before": [
@@ -207,13 +207,13 @@
    },
    "passed": true,
    "s": 0.15,
-   "dim_area_pct": 62.81,
-   "light_loss_pct": 84.49,
+   "dim_area_pct": 62.35,
+   "light_loss_pct": 80.34,
    "mask_jitter": 0.829,
-   "gt_recall_pct": 94.9,
-   "gt_precision_pct": 99.7,
-   "psnr_outside_db": 42.3,
-   "sec": 20.2
+   "gt_recall_pct": 94.8,
+   "gt_precision_pct": 99.8,
+   "psnr_outside_db": 44.2,
+   "sec": 20.8
   }
  },
  {
@@ -226,7 +226,7 @@
    ],
    "mask_area_pct": 55.52,
    "last_fail": {
-    "s": 0.7,
+    "s": 0.5,
     "G": [
      "적색 연장"
     ],
@@ -235,14 +235,14 @@
     ]
    },
    "passed": true,
-   "s": 0.5,
-   "dim_area_pct": 53.47,
-   "light_loss_pct": 41.94,
+   "s": 0.35,
+   "dim_area_pct": 53.25,
+   "light_loss_pct": 42.07,
    "mask_jitter": 0.323,
    "gt_recall_pct": 100.0,
-   "gt_precision_pct": 97.9,
-   "psnr_outside_db": 46.1,
-   "sec": 13.2
+   "gt_precision_pct": 98.0,
+   "psnr_outside_db": 44.6,
+   "sec": 19.4
   },
   "G": {
    "labels_before": [
@@ -276,7 +276,7 @@
    "gt_recall_pct": 97.5,
    "gt_precision_pct": 100.0,
    "psnr_outside_db": 99.0,
-   "sec": 18.0
+   "sec": 17.5
   }
  },
  {
@@ -289,21 +289,21 @@
    ],
    "mask_area_pct": 41.15,
    "last_fail": {
-    "s": 0.35,
+    "s": 0.25,
     "G": [],
     "v1": [
      "빠른 장면 전환"
     ]
    },
    "passed": true,
-   "s": 0.25,
-   "dim_area_pct": 40.76,
-   "light_loss_pct": 43.11,
+   "s": 0.15,
+   "dim_area_pct": 40.44,
+   "light_loss_pct": 44.57,
    "mask_jitter": 1.047,
    "gt_recall_pct": 100.0,
    "gt_precision_pct": 100.0,
    "psnr_outside_db": 99.0,
-   "sec": 20.9
+   "sec": 30.0
   },
   "G": {
    "labels_before": [],
@@ -311,7 +311,7 @@
    "passed": false,
    "s": null,
    "note": "마스크 없음(그 판정기가 위험을 못 찾음)",
-   "sec": 0.0
+   "sec": 0.1
   },
   "G2": {
    "labels_before": [],
@@ -319,7 +319,7 @@
    "passed": false,
    "s": null,
    "note": "마스크 없음(그 판정기가 위험을 못 찾음)",
-   "sec": 0.0
+   "sec": 0.1
   }
  },
  {
@@ -332,7 +332,7 @@
    ],
    "mask_area_pct": 30.73,
    "last_fail": {
-    "s": 0.35,
+    "s": 0.25,
     "G": [
      "휘도 플래시"
     ],
@@ -341,14 +341,14 @@
     ]
    },
    "passed": true,
-   "s": 0.25,
-   "dim_area_pct": 29.46,
-   "light_loss_pct": 73.33,
+   "s": 0.15,
+   "dim_area_pct": 29.54,
+   "light_loss_pct": 77.34,
    "mask_jitter": 1.047,
    "gt_recall_pct": 29.5,
    "gt_precision_pct": 100.0,
    "psnr_outside_db": 99.0,
-   "sec": 13.4
+   "sec": 17.8
   },
   "G": {
    "labels_before": [
@@ -356,7 +356,7 @@
    ],
    "mask_area_pct": 38.02,
    "last_fail": {
-    "s": 0.35,
+    "s": 0.25,
     "G": [
      "휘도 플래시"
     ],
@@ -365,14 +365,14 @@
     ]
    },
    "passed": true,
-   "s": 0.25,
-   "dim_area_pct": 37.94,
-   "light_loss_pct": 74.2,
+   "s": 0.15,
+   "dim_area_pct": 37.87,
+   "light_loss_pct": 78.28,
    "mask_jitter": 0.524,
    "gt_recall_pct": 37.9,
    "gt_precision_pct": 100.0,
    "psnr_outside_db": 99.0,
-   "sec": 13.2
+   "sec": 15.9
   },
   "G2": {
    "labels_before": [
@@ -380,7 +380,7 @@
    ],
    "mask_area_pct": 34.9,
    "last_fail": {
-    "s": 0.35,
+    "s": 0.25,
     "G": [
      "휘도 플래시"
     ],
@@ -389,14 +389,14 @@
     ]
    },
    "passed": true,
-   "s": 0.25,
-   "dim_area_pct": 34.81,
-   "light_loss_pct": 73.87,
+   "s": 0.15,
+   "dim_area_pct": 34.74,
+   "light_loss_pct": 77.92,
    "mask_jitter": 0.733,
-   "gt_recall_pct": 34.8,
+   "gt_recall_pct": 34.7,
    "gt_precision_pct": 100.0,
    "psnr_outside_db": 99.0,
-   "sec": 13.0
+   "sec": 15.8
   }
  },
  {
@@ -410,20 +410,22 @@
    "mask_area_pct": 32.29,
    "last_fail": {
     "s": 0.5,
-    "G": [],
+    "G": [
+     "정적 공간 패턴"
+    ],
     "v1": [
      "정적 공간 패턴"
     ]
    },
    "passed": true,
    "s": 0.35,
-   "dim_area_pct": 30.99,
-   "light_loss_pct": 43.29,
+   "dim_area_pct": 30.09,
+   "light_loss_pct": 38.74,
    "mask_jitter": 0.891,
    "gt_recall_pct": 100.0,
-   "gt_precision_pct": 74.9,
-   "psnr_outside_db": 28.2,
-   "sec": 20.2
+   "gt_precision_pct": 76.1,
+   "psnr_outside_db": 30.0,
+   "sec": 24.3
   },
   "G": {
    "labels_before": [
@@ -432,20 +434,22 @@
    "mask_area_pct": 69.6,
    "last_fail": {
     "s": 0.5,
-    "G": [],
+    "G": [
+     "정적 공간 패턴"
+    ],
     "v1": [
      "정적 공간 패턴"
     ]
    },
    "passed": true,
    "s": 0.35,
-   "dim_area_pct": 67.44,
-   "light_loss_pct": 60.25,
+   "dim_area_pct": 65.76,
+   "light_loss_pct": 53.96,
    "mask_jitter": 0.0,
    "gt_recall_pct": 100.0,
-   "gt_precision_pct": 84.6,
-   "psnr_outside_db": 33.7,
-   "sec": 20.6
+   "gt_precision_pct": 86.8,
+   "psnr_outside_db": 35.8,
+   "sec": 23.3
   },
   "G2": {
    "labels_before": [
@@ -454,20 +458,22 @@
    "mask_area_pct": 24.19,
    "last_fail": {
     "s": 0.5,
-    "G": [],
+    "G": [
+     "정적 공간 패턴"
+    ],
     "v1": [
      "정적 공간 패턴"
     ]
    },
    "passed": true,
    "s": 0.35,
-   "dim_area_pct": 23.91,
-   "light_loss_pct": 40.97,
+   "dim_area_pct": 23.74,
+   "light_loss_pct": 36.67,
    "mask_jitter": 0.581,
-   "gt_recall_pct": 99.8,
-   "gt_precision_pct": 99.2,
-   "psnr_outside_db": 58.2,
-   "sec": 20.2
+   "gt_recall_pct": 99.5,
+   "gt_precision_pct": 99.6,
+   "psnr_outside_db": 60.5,
+   "sec": 22.5
   }
  }
 ]
