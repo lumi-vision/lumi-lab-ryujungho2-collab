@@ -34,6 +34,7 @@ import lumi_judge as J  # noqa: E402
 from lumi_judge.mask_ops import apply_partial_b2_dimming_bgr  # noqa: E402
 
 OUT = ROOT / "checks" / "dimming"
+STILLS = ROOT / "data" / "dimming_stills"   # 정지 이미지는 깃 제외 폴더(바탕에 South 2021 장면 섞임 — 재배포 금지, 12-02)
 KINDS = {"lum_flash": "000", "red_flash": "000", "lum_ext": "000", "red_ext": "000", "scene": "000", "intersection": "000", "pattern": "003"}
 LEVELS = [0.7, 0.5, 0.35, 0.25, 0.15, 0.08]
 CFG_V1 = J.PartialMaskConfig()
