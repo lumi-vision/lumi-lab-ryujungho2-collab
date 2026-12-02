@@ -220,7 +220,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--only", default="")
     a = ap.parse_args(); sys.stdout.reconfigure(encoding="utf-8")
     only = set(filter(None, a.only.split(",")))
-    (OUT / "stills").mkdir(parents=True, exist_ok=True)
+    STILLS.mkdir(parents=True, exist_ok=True)
     res = []
     for k, n in KINDS.items():
         if only and k not in only:
@@ -258,7 +258,7 @@ def main():
             row[j] = rec
             print(f"  {k:13s} {j:3s} {json.dumps(rec, ensure_ascii=False)}", flush=True)
         im = np.concatenate([cv2.putText(cv2.resize(f, (384, 216)).copy(), t, (6, 20), cv2.FONT_HERSHEY_SIMPLEX, .55, (5, 183, 242), 2) for t, f in panels], 1)
-        cv2.imwrite(str(OUT / "stills" / f"{k}.png"), im)
+        cv2.imwrite(str(STILLS / f"{k}.png"), im)
         res.append(row)
         del x; torch.cuda.empty_cache()
     (OUT / "stage1.json").write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
