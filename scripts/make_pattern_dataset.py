@@ -101,8 +101,8 @@ def prep():
         img = cv2.imread(r["path"])
         img = cv2.resize(img, (W, H), interpolation=cv2.INTER_AREA)
         if r["ann"]:
-            a = cv2.imread(r["ann"], cv2.IMREAD_UNCHANGED)
-            a = a if a.ndim == 2 else a[..., 0]
+            from PIL import Image                                          # 팔레트 PNG — 색인 그대로(cv2 는 BGR 로 풀어 객체를 잃음, 2026-12-03 버그)
+            a = np.array(Image.open(r["ann"]))
             lab = cv2.resize(a.astype(np.uint8), (W, H), interpolation=cv2.INTER_NEAREST)
         else:
             with torch.no_grad():
