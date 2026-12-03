@@ -1,0 +1,22 @@
+{
+ "n_frames": 718,
+ "n_videos": 90,
+ "recall_median": 0.9512889589767177,
+ "recall_mean": 0.8860460252817939,
+ "precision_median": 0.8083133274556433,
+ "iou_median": 0.7222114152813164,
+ "iou_mean": 0.6440490460748886,
+ "frac_recall_ge_0.8": 0.8635097493036211,
+ "frac_empty_pred": 0.009749303621169917,
+ "video_iou_p10": 0.28514743326125597,
+ "worst_videos": [
+  "davis/varanus-cage",
+  "davis/scooter-board",
+  "davis/breakdance",
+  "davis/skate-park",
+  "davis/tractor-sand",
+  "davis/dancing",
+  "davis/dog-gooses",
+  "davis/lady-running"
+ ]
+}

@@ -1,0 +1,3487 @@
+{
+ "arm": "B",
+ "seed": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 0.5854482826292515
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.38027813442548114
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3582321132371823
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.35116474754239124
+  }
+ ],
+ "scoring": "logit_fp32",
+ "thr": 11.246989250183105,
+ "val_auc": 1.0,
+ "S-A": {
+  "auc": 1.0,
+  "auc_vs_near": 1.0,
+  "sens@thr": 0.8593333333333333,
+  "fpr@thr": 0.0,
+  "iou": 0.9861922653408083,
+  "leak": null,
+  "n_leak": 0
+ },
+ "S-B": {
+  "auc": 1.0,
+  "auc_vs_near": 1.0,
+  "sens@thr": 0.9373333333333334,
+  "fpr@thr": 0.0,
+  "iou": 0.986014351003283,
+  "leak": null,
+  "n_leak": 0
+ },
+ "S-C": {
+  "auc": 1.0,
+  "auc_vs_near": 1.0,
+  "sens@thr": 0.8973333333333333,
+  "fpr@thr": 0.0,
+  "iou": 0.9650748636465057,
+  "leak": 0.07084600592714246,
+  "n_leak": 1116
+ },
+ "real": [
+  {
+   "set": "RH",
+   "id": "L001",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.57868480682373,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L002",
+   "truth": "안전",
+   "texture": true,
+   "score": -1.6742976903915405,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L003",
+   "truth": "위험",
+   "texture": false,
+   "score": -7.96358585357666,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L004",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.489522933959961,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L005",
+   "truth": "위험",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L006",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.958122253417969,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L007",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.063080787658691,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L008",
+   "truth": "안전",
+   "texture": true,
+   "score": -4.981742858886719,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L009",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.742134094238281,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L010",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.190638542175293,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L011",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.23303508758545,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L013",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.001844882965088,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L014",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.785752296447754,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L015",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.428007125854492,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L016",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.095478057861328,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L017",
+   "truth": "위험",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L018",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.876404762268066,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L019",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.006341934204102,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L020",
+   "truth": "위험",
+   "texture": false,
+   "score": -0.8633803129196167,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L021",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.430838584899902,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L022",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.420109748840332,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L023",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.621435165405273,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L024",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.979381561279297,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L025",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.926074028015137,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L026",
+   "truth": "안전",
+   "texture": true,
+   "score": -6.99696159362793,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L027",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.679764747619629,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L029",
+   "truth": "안전",
+   "texture": true,
+   "score": -5.830156326293945,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L030",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.873247146606445,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L031",
+   "truth": "안전",
+   "texture": true,
+   "score": -2.958167791366577,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L032",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.887681007385254,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L033",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.806858539581299,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L034",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.867228507995605,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L035",
+   "truth": "안전",
+   "texture": true,
+   "score": -11.207843780517578,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L036",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.18642520904541,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L037",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.065902709960938,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L039",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.403953552246094,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L040",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.725542068481445,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L041",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.012568950653076,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L042",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L043",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.845524787902832,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L044",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.5020751953125,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L045",
+   "truth": "위험",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L046",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.543981552124023,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L047",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.96935749053955,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L048",
+   "truth": "안전",
+   "texture": true,
+   "score": -5.3463053703308105,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L049",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.838994979858398,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L050",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.972074508666992,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L051",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.926558494567871,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L052",
+   "truth": "안전",
+   "texture": true,
+   "score": -0.015951307490468025,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L053",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.203632831573486,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L054",
+   "truth": "안전",
+   "texture": true,
+   "score": -3.596317768096924,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L055",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.42783260345459,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L056",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L057",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.67090892791748,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L058",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.7570953369140625,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L059",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.803753852844238,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L060",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.017874717712402,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L061",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.455168724060059,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L062",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.166552543640137,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L063",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.694137573242188,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L064",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.1875638961792,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L065",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.819916725158691,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L066",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.019155502319336,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L067",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.731184005737305,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L068",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.610459327697754,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L069",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.550479888916016,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L070",
+   "truth": "안전",
+   "texture": true,
+   "score": -6.750165939331055,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L071",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.724699974060059,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L072",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.908019065856934,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L073",
+   "truth": "위험",
+   "texture": false,
+   "score": -5.584157943725586,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L074",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.192577362060547,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L075",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.11557674407959,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L076",
+   "truth": "안전",
+   "texture": true,
+   "score": -1.684009313583374,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L077",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.069266319274902,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L078",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L079",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.282767295837402,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L080",
+   "truth": "안전",
+   "texture": true,
+   "score": -4.613462924957275,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L081",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.13137435913086,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L082",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L083",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.138043403625488,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L084",
+   "truth": "위험",
+   "texture": false,
+   "score": 2.4579172134399414,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L085",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.962893009185791,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L086",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.589742660522461,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L087",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.977828025817871,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L088",
+   "truth": "위험",
+   "texture": false,
+   "score": -5.162965297698975,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L089",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.832082748413086,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L090",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.53628921508789,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L091",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.355643272399902,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L092",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.562294006347656,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L093",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.320400238037109,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L094",
+   "truth": "안전",
+   "texture": true,
+   "score": -11.5938138961792,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L095",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.831602096557617,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L096",
+   "truth": "안전",
+   "texture": true,
+   "score": -6.073115348815918,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L097",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.713496208190918,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L098",
+   "truth": "위험",
+   "texture": false,
+   "score": -7.237631797790527,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L099",
+   "truth": "안전",
+   "texture": true,
+   "score": -6.703843593597412,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L100",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.92306137084961,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L101",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.673303604125977,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L102",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.312771797180176,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L103",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.9410400390625,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L104",
+   "truth": "안전",
+   "texture": true,
+   "score": -6.606508255004883,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L105",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.330928802490234,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L106",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.315471649169922,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L107",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.939266204833984,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L108",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.179980278015137,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L109",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.943564414978027,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L111",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.045236587524414,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L112",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.633913040161133,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L113",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.73526668548584,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L114",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.346968650817871,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L115",
+   "truth": "위험",
+   "texture": false,
+   "score": -1.5601238012313843,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L116",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L117",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.17071533203125,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L118",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.611408233642578,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L119",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.40726089477539,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L120",
+   "truth": "안전",
+   "texture": true,
+   "score": -0.05927548184990883,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L121",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L122",
+   "truth": "안전",
+   "texture": true,
+   "score": -11.045100212097168,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L123",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.196585655212402,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L124",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.995096206665039,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L125",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.567876815795898,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L126",
+   "truth": "안전",
+   "texture": true,
+   "score": -3.8795788288116455,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L127",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.488319396972656,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L128",
+   "truth": "안전",
+   "texture": false,
+   "score": -1.2319332361221313,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L129",
+   "truth": "안전",
+   "texture": true,
+   "score": -9.204673767089844,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L130",
+   "truth": "안전",
+   "texture": true,
+   "score": -7.585200786590576,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L131",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.014491081237793,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L132",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.62277603149414,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L133",
+   "truth": "안전",
+   "texture": true,
+   "score": -10.06987476348877,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L134",
+   "truth": "안전",
+   "texture": true,
+   "score": -8.98004150390625,
+   "flag": false
+  },
+  {
+   "set": "RH",
+   "id": "L135",
+   "truth": "안전",
+   "texture": true,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-484",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.857588768005371,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-81",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.779440879821777,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-369",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.179005146026611,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-36",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.864356994628906,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-179",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.981928825378418,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-464",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.187825679779053,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-214",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.244126319885254,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-124",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.598081588745117,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-40",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.809354782104492,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-457",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.88748836517334,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-362",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.913923263549805,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-417",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.368131637573242,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-466",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.311627388000488,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-373",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.074136734008789,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-457",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.267193794250488,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-311",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.213045120239258,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-430",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.266206741333008,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-332",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.239799499511719,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-85",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.209268569946289,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-198",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.331506729125977,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-473",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.198144912719727,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-3",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.182254791259766,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-411",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.50397777557373,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-109",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.087687492370605,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-44",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.105157375335693,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-472",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.158687591552734,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-493",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.685001373291016,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-152",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.655134201049805,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-213",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.302998542785645,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-305",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.17119026184082,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-243",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.432107925415039,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-137",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.987461566925049,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-60",
+   "truth": "안전",
+   "texture": false,
+   "score": 10.342486381530762,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-467",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.223567962646484,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-463",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.028396606445312,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-329",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.31249475479126,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-326",
+   "truth": "안전",
+   "texture": false,
+   "score": 0.0010848137317225337,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-322",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.005274772644043,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-358",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.522388458251953,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-10",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.979783058166504,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-47",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.9926438331604,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-102",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.933886528015137,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-216",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.666114807128906,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-445",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.37771987915039,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-202",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.816045761108398,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-130",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.090941429138184,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-114",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.339285373687744,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-42",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.091554641723633,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-499",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.479520797729492,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-140",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.18482780456543,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-79",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.689007759094238,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-184",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.13707447052002,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-499",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.865150451660156,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-35",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.51645278930664,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-133",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.124197959899902,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-408",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.004670143127441,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-465",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.064955711364746,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-426",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-372",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.813270568847656,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-348",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.28406047821045,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-424",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.66601848602295,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-195",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.004194259643555,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-175",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.266448974609375,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-357",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.394579887390137,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-52",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.622594356536865,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-43",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.927190780639648,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-399",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.241867065429688,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-364",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.341212272644043,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-143",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.347728729248047,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-195",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.6016359329223633,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-318",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.743296146392822,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-139",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.674539566040039,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-492",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.27759313583374,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-49",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.469185829162598,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-185",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.997673988342285,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-7",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.490233898162842,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-365",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.187058448791504,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-232",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.335039138793945,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-22",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.06230354309082,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-306",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.516512870788574,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-205",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.819201469421387,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-256",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.150459289550781,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-131",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.339447975158691,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-229",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.674564838409424,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-406",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.544736862182617,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-111",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.065712928771973,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-322",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.189226150512695,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-70",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.240696430206299,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-453",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.0884623527526855,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-415",
+   "truth": "안전",
+   "texture": false,
+   "score": -0.15861204266548157,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-64",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.393941879272461,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-480",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-230",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.744540691375732,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-150",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.875678062438965,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-28",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.100406646728516,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-9",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.935239315032959,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-402",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.125696182250977,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-498",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.053624153137207,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-55",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.944286346435547,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-362",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-437",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.336668014526367,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-220",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.517229080200195,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-216",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.875737190246582,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-328",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.861006736755371,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-335",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-88",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.85968017578125,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-173",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.643255233764648,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-82",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.945929527282715,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-392",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.545544624328613,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-204",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.416604995727539,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-207",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.9941940307617188,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-448",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.516891479492188,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-340",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.928689956665039,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-133",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-27",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.289916038513184,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-285",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.16856575012207,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-115",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.318840980529785,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-378",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.148190498352051,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-129",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.598937034606934,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-112",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.47246265411377,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-29",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.430961608886719,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-449",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.610942363739014,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-394",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.1968793869018555,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-153",
+   "truth": "안전",
+   "texture": false,
+   "score": -0.1402454376220703,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-437",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.20534896850586,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-98",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.283942222595215,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-222",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.274779796600342,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-4",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.88820743560791,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-185",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.107759475708008,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-142",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.8955912590026855,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-493",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.312224388122559,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-342",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.922727584838867,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-180",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.030966281890869,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-409",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.127470970153809,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-156",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.863197326660156,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-291",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.368227005004883,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-257",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-331",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.360970497131348,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-372",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.153857231140137,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-266",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.59542179107666,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-485",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.929421424865723,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-186",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.89083194732666,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-390",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.369820594787598,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-290",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.673402786254883,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-275",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.31550407409668,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-364",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.771066665649414,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-198",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.948025703430176,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-305",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.3560123443603516,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-257",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.652293682098389,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-36",
+   "truth": "안전",
+   "texture": false,
+   "score": -0.45410844683647156,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-270",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.9948248863220215,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-317",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.758442878723145,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-192",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.71821117401123,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-381",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.367923736572266,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-424",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.165648460388184,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-482",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.327943801879883,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-231",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.543135643005371,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-257",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.931183815002441,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-246",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.76304817199707,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-202",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.834939956665039,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-183",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.427679061889648,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-445",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.292560577392578,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-426",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.854673385620117,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-244",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.2358574867248535,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-271",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.328200340270996,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-206",
+   "truth": "안전",
+   "texture": false,
+   "score": -0.3984187841415405,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-188",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.584563255310059,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-397",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.352907180786133,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-314",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.294517517089844,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-253",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.274519920349121,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-278",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.131246566772461,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-132",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.216453552246094,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-57",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.587183952331543,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-302",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.1396026611328125,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-224",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.323382377624512,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-315",
+   "truth": "안전",
+   "texture": false,
+   "score": -1.809906005859375,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-65",
+   "truth": "안전",
+   "texture": false,
+   "score": -12.164570808410645,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-211",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.052517890930176,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-406",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.047124862670898,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-127",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.138697624206543,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-274",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.789266109466553,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-421",
+   "truth": "안전",
+   "texture": false,
+   "score": -13.463193893432617,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-187",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.972078800201416,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-101",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.439008712768555,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-12",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.337581157684326,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-165",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.133913040161133,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-201",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.298070907592773,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-364",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.022119998931885,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-451",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.853339195251465,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-197",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-105",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.74631929397583,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-173",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.223310470581055,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-396",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.931682586669922,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-375",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.20087718963623,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-417",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.693306922912598,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-403",
+   "truth": "안전",
+   "texture": false,
+   "score": -0.5307110548019409,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-29",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.2140743732452393,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-130",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.658222198486328,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-84",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.173873901367188,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-383",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.016128540039062,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-110",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.735819339752197,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-289",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.882575035095215,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-54",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.046796798706055,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-98",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.02230453491211,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-173",
+   "truth": "안전",
+   "texture": false,
+   "score": -3.9334797859191895,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-57",
+   "truth": "안전",
+   "texture": false,
+   "score": -0.27362263202667236,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-279",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.446248054504395,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-201",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.381369590759277,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-100",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.588809967041016,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-0",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.563437461853027,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-124",
+   "truth": "안전",
+   "texture": false,
+   "score": -1.6458133459091187,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-148",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.518993377685547,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-52",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.740236759185791,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-333",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.766038417816162,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-266",
+   "truth": "안전",
+   "texture": false,
+   "score": -3.058344602584839,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-307",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.7225751876831055,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-125",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.974441528320312,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-240",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.091509819030762,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-297",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.49476957321167,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-470",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.660901069641113,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-264",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.046409606933594,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-350",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.569952964782715,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-410",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.677779197692871,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-163",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.723535537719727,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-222",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.407986640930176,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-175",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.763173580169678,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-151",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.206157684326172,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-342",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.920156002044678,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-213",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.860091209411621,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-292",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.234017372131348,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-7",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.79084587097168,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-157",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.519962310791016,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-315",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.691642761230469,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-253",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.513532638549805,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-469",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.445240020751953,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-338",
+   "truth": "안전",
+   "texture": false,
+   "score": -3.436285972595215,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-480",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.627837181091309,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-314",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.845370769500732,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-295",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.870678901672363,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-363",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.544858932495117,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-35",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.164907455444336,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-180",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.12672233581543,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-123",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.700751304626465,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-319",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.763679504394531,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-135",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.14544153213501,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-237",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.753424644470215,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-440",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.016173362731934,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-226",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.107672691345215,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-43",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.6903457641601562,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-418",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.308327674865723,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-91",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.903825759887695,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-439",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.368513107299805,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-84",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.9112250804901123,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-465",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.67638874053955,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-331",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.482129096984863,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-22",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.141357421875,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-118",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.976381301879883,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-316",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.409360885620117,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-159",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.991812705993652,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-488",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.455174446105957,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-233",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.0748701095581055,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-179",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.70706844329834,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-93",
+   "truth": "안전",
+   "texture": false,
+   "score": 2.0428927882676362e-08,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-404",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.562592506408691,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-412",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.119297981262207,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-244",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.739750862121582,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-449",
+   "truth": "안전",
+   "texture": false,
+   "score": -5.987871170043945,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-350",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.68433952331543,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-208",
+   "truth": "안전",
+   "texture": false,
+   "score": -3.6119465827941895,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-343",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.937952518463135,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-439",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.287707328796387,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-399",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.113828182220459,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-112",
+   "truth": "안전",
+   "texture": false,
+   "score": -1.5332170724868774,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-16",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.851375579833984,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-186",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.86211633682251,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-310",
+   "truth": "안전",
+   "texture": false,
+   "score": -6.144293308258057,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-168",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.687670707702637,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-219",
+   "truth": "안전",
+   "texture": false,
+   "score": -9.94530200958252,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-477",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.266314506530762,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-69",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.6464688777923584,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-128",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.80253791809082,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-62",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.334948539733887,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-456",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.774596214294434,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-17",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.030961990356445,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-457",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.432893753051758,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-204",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.853113174438477,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-171",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.378426551818848,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-285",
+   "truth": "안전",
+   "texture": false,
+   "score": -10.155181884765625,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-233",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.812296867370605,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-370",
+   "truth": "안전",
+   "texture": false,
+   "score": -2.731905937194824,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-72",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.827831268310547,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tumblr-404",
+   "truth": "안전",
+   "texture": false,
+   "score": -7.803318500518799,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-368",
+   "truth": "안전",
+   "texture": false,
+   "score": -4.405702590942383,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "twitter-136",
+   "truth": "안전",
+   "texture": false,
+   "score": -12.213663101196289,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "tenor-157",
+   "truth": "안전",
+   "texture": false,
+   "score": -8.54979133605957,
+   "flag": false
+  },
+  {
+   "set": "RS",
+   "id": "giphy-68",
+   "truth": "안전",
+   "texture": false,
+   "score": -11.341198921203613,
+   "flag": false
+  }
+ ],
+ "R-H 안전": {
+  "n": 121,
+  "flag": 0
+ },
+ "R-H 질감": {
+  "n": 98,
+  "flag": 0
+ },
+ "R-H 위험": {
+  "n": 10,
+  "flag": 0
+ },
+ "R-S 안전": {
+  "n": 296,
+  "flag": 0
+ },
+ "real_auc_desc": 0.8756594724220623
+}
