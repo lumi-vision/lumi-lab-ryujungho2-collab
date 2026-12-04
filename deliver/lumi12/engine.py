@@ -1,5 +1,8 @@
 """루미 1.2 — 격자 판정기 G(GPU) + 사람 선호 감광(합집합·시간 고정) + 교차 재검사.
 
+1.2.2 (2026-12-04): 패턴 위험 프레임(±0.5 초)은 감광 마스크 영역을 GPU 가우시안으로 흐린 뒤 감광(흐림 σ 0.8→1.2→1.8 × 폭/640, 단계마다 감광률 이분 탐색).
+  감광만으로는 줄무늬의 상대 대비가 그대로라(합성 72 개: 0.55 → 0.55) 패턴 구간에 흐리기를 더함 → 0.11. 깜빡임만 있는 영상은 1.2.1 과 똑같이 동작.
+
 웹플레이어 `colab/b2_video.py` 의 `process_b2(..., version="1.2")` 에서 호출된다. 입출력 계약은 1.0/1.1 과 같다:
   반환 dict = {"kind": "video"|"detection", "danger_segments": [...], "verified_strengths": [...], "output_path"?, "hazard_types"?}
 
@@ -359,12 +362,36 @@ def passes(res, hazard_labels):
     return not any(res["labels"][l].any() for l in hazard_labels) and not res["v1_flashy"].any()
 
 
+BLUR_SIGMAS = (0.8, 1.2, 1.8)   # (1.2.2) 패턴 프레임 흐림 σ(640 폭 기준 px) 단계 — 각 단계마다 감광률 이분 탐색, 통과하면 멈춤(실험: 합성 66/72·Kaya 4/4 가 0.8 에서 통과)
 RED_TARGET_RATIO = 0.75   # 포화 빨강(선형 R/(R+G+B) ≥ 0.8, WCAG·ITU 적색 정의)만 이 비율까지 필요한 만큼 채도를 낮춤 — 빨강은 남김(12-02 사용자 확인: 완전 무채색은 오히려 어색)
 
 
-def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_frame=None):
+_BLUR_K = {}
+
+
+def _gpu_blur(L, sigma):
+    """(1.2.2) 선형광 [H,W,3] float32 가우시안 흐리기 — GPU(torch) 분리형 합성곱, 가장자리 반사. cv2.GaussianBlur 와 같은 식(반경 ≈ 4σ)."""
+    import numpy as np
+    import torch
+    k = _BLUR_K.get(sigma)
+    if k is None:
+        r = max(1, int(round(4 * sigma)))
+        x = torch.arange(-r, r + 1, dtype=torch.float32)
+        g = torch.exp(-(x * x) / (2 * sigma * sigma)); g = (g / g.sum()).cuda()
+        k = _BLUR_K[sigma] = (g.view(1, 1, 1, -1).repeat(3, 1, 1, 1), g.view(1, 1, -1, 1).repeat(3, 1, 1, 1), r)
+    kx, ky, r = k
+    t = torch.from_numpy(np.ascontiguousarray(L)).cuda().permute(2, 0, 1)[None]
+    t = torch.nn.functional.conv2d(torch.nn.functional.pad(t, (r, r, 0, 0), mode="reflect"), kx, groups=3)
+    t = torch.nn.functional.conv2d(torch.nn.functional.pad(t, (0, 0, r, r), mode="reflect"), ky, groups=3)
+    return t[0].permute(1, 2, 0).cpu().numpy()
+
+
+def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_frame=None, blur_frames=None, blur_sigma=0.0):
     """선형광에서 ① 적색 위험 영역의 **포화 빨강만** 밝기를 유지한 채 빨강 비율 0.75 까지 채도를 낮추고(1.2.1, 12-02)
-    ② 감광 마스크 영역은 밝기를 곱해 낮춘다. 이전(1.2)의 '빨강 채널 추가 감광'은 빨강을 검붉게만 만들어 채도가 남았음."""
+    ② 감광 마스크 영역은 밝기를 곱해 낮춘다. 이전(1.2)의 '빨강 채널 추가 감광'은 빨강을 검붉게만 만들어 채도가 남았음.
+    ③ (1.2.2) 패턴 위험 프레임(blur_frames[t])은 감광 전에 감광 마스크 영역을 선형광 가우시안(σ = blur_sigma × 폭/640 px)으로 흐린다.
+       감광은 밝기를 곱해 줄여 줄무늬의 상대 대비(Michelson)가 그대로 남는다 — 흐리기는 줄무늬 자체를 지운다
+       (합성 72 개: 상대 대비 0.55 → 0.11, 앞의 사람·사물은 거의 그대로 — 실험 기록 README 참고)."""
     import cv2
     import numpy as np
     from lumi_judge.mask_ops import upsample_weight_mask
@@ -379,7 +406,7 @@ def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_fra
                 ok, frame = cap.read()
                 if not ok:
                     raise ValueError("감광 후보를 만들 때 원본 프레임을 읽을 수 없습니다.")
-                if percent and (M8[t].any() or R8[t].any()):
+                if (percent or (blur_sigma > 0 and blur_frames is not None and t < len(blur_frames) and blur_frames[t])) and (M8[t].any() or R8[t].any()):
                     h, w = frame.shape[:2]
                     L = to_lin[frame]                                           # BGR 선형광
                     if R8[t].any():
@@ -393,6 +420,9 @@ def render(source, target, fps, M8, R8, percent, encoder_factory, timing, on_fra
                         L = Y[..., None] + (L - Y[..., None]) * k[..., None]   # 밝기 유지
                     if M8[t].any():
                         wm = upsample_weight_mask(M8[t], target_width=w, target_height=h)
+                        if blur_sigma > 0 and blur_frames is not None and t < len(blur_frames) and blur_frames[t]:
+                            sg = blur_sigma * max(1.0, w / 640.0)                # 판정기는 화면 기준(cpd) — 해상도가 크면 줄무늬도 굵음
+                            L = L * (1.0 - wm)[..., None] + _gpu_blur(L, sg) * wm[..., None]
                         L = L * (1.0 - wm * (1.0 - s))[..., None]
                     L = np.clip(L, 0, 1)
                     enc = np.where(L <= .0031308, L * 12.92, 1.055 * np.power(L, 1 / 2.4) - .055)
@@ -446,6 +476,12 @@ def process_lumi12(source, destination, analysis_mode, hazard_types, *, report, 
     Mr, Rr, reg_info = regularize(orig["mask"], orig["red"], fps, orig.get("picture"), need=need, cuts=orig.get("cuts"))
     Mf, Rf, _ = regularize(orig["mask"], orig["red"], fps, orig.get("picture"), full_frac=0.0, need=need, cuts=orig.get("cuts"))
     families = [("구간 정리", Mr, Rr), ("구간 전체 화면", Mf, Rf)]               # 둘 다 실패하면 감광본 없음(위험 구간만 알림)
+    pat_frames = np.zeros(frame_count, bool)                                    # (1.2.2) 패턴 위험 프레임 ±0.5 초 — 이 프레임만 흐리기
+    for l in ("정적 공간 패턴", "동적 공간 패턴"):
+        if l in labels:
+            pat_frames |= orig["labels"][l][:frame_count]
+    pat_frames = _dilate(pat_frames, int(round(0.5 * fps)))
+    sigmas = BLUR_SIGMAS if pat_frames.any() else (0.0,)
     has_mask = bool(orig["mask"].any() or orig["red"].any())
 
     def enc(src, target, width, height, fps_, timing_, on_frame):
@@ -457,9 +493,13 @@ def process_lumi12(source, destination, analysis_mode, hazard_types, *, report, 
         work = Path(directory)
         tried = {}
 
+        cur = {"sigma": 0.0}
+
         def test(fam, M8, R8, p, a, b):
+            fam = f"{fam}·흐림{cur['sigma']}" if cur["sigma"] else fam
             path = work / f"{fam}-{p}.mp4"
-            render(source, path, fps, M8, R8, p, enc, timing, on_frame=tick(a, (a + b) // 2, f"감광 {p}% 후보 생성 중"))
+            render(source, path, fps, M8, R8, p, enc, timing, on_frame=tick(a, (a + b) // 2, f"감광 {p}% 후보 생성 중"),
+                   blur_frames=pat_frames, blur_sigma=cur["sigma"])
             n_enc, fps_enc = helpers["probe"](path)
             if n_enc != frame_count or abs(fps_enc - fps) > .001:
                 raise ValueError("루미 1.2 후보의 시간축이 원본과 일치하지 않습니다.")
@@ -482,7 +522,8 @@ def process_lumi12(source, destination, analysis_mode, hazard_types, *, report, 
                 verified.append((0, tried[(fam, 0)][1]))
         else:
             slot = 0
-            for fam, M8, R8 in families:
+            for fam, M8, R8, sg in [(f, m, r, g) for (f, m, r) in families for g in sigmas]:   # 구간 감광에서 흐림을 올려 보고, 안 되면 전체 화면
+                cur["sigma"] = sg
                 if deadline - monotonic() < 60:
                     break
                 lo, hi = 0, len(PERCENTS) - 1
@@ -497,8 +538,9 @@ def process_lumi12(source, destination, analysis_mode, hazard_types, *, report, 
                         best, hi = mid, mid
                     else:
                         lo = mid + 1
-                verified = sorted((p, path) for (f, p), (ok, path) in tried.items() if f == fam and ok)
-                used_family = fam
+                famk = f"{fam}·흐림{cur['sigma']}" if cur["sigma"] else fam
+                verified = sorted((p, path) for (f, p), (ok, path) in tried.items() if f == famk and ok)
+                used_family = famk
                 break
         progress.update(97, "검증 결과 저장 중")
         out = []
