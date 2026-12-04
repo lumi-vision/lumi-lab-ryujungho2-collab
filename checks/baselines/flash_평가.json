@@ -1,0 +1,8224 @@
+[
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.3473561108112335,
+  "psnr_outside": 25.9199112256368,
+  "changed_frac": 0.5743435832208077
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.492323637008667,
+  "psnr_outside": 28.875594774882,
+  "changed_frac": 0.404065041875643
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.20833333333333334,
+  "brightness": 0.7783893942832947,
+  "psnr_outside": 40.747976303100586,
+  "changed_frac": 0.15678072956854422
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.359375,
+  "brightness": 0.7499193549156189,
+  "psnr_outside": 39.5524107615153,
+  "changed_frac": 0.07170626165444959
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2708333333333333,
+  "brightness": 0.3831535279750824,
+  "psnr_outside": 26.84300438563029,
+  "changed_frac": 0.4871640303497942
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3541666666666667,
+  "brightness": 0.40897858142852783,
+  "psnr_outside": 27.286757389704388,
+  "changed_frac": 0.4082787282182356
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_015",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3541666666666667,
+  "brightness": 0.40897858142852783,
+  "psnr_outside": 27.286757389704388,
+  "changed_frac": 0.4082787282182356
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.45267802476882935,
+  "psnr_outside": 25.9621000289917,
+  "changed_frac": 0.5913143707400977
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.6060308814048767,
+  "psnr_outside": 32.760693073272705,
+  "changed_frac": 0.23890441141010801
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 0.8969599604606628,
+  "psnr_outside": 36.24138641357422,
+  "changed_frac": 0.16530103644225821
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.28125,
+  "brightness": 0.9076918363571167,
+  "psnr_outside": 39.32560666402181,
+  "changed_frac": 0.0035553606449331278
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3177083333333333,
+  "brightness": 0.5440822243690491,
+  "psnr_outside": 30.22841517130534,
+  "changed_frac": 0.4167746712641461
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2760416666666667,
+  "brightness": 0.6227952241897583,
+  "psnr_outside": 32.14173285166422,
+  "changed_frac": 0.2647134914319702
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_000",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2760416666666667,
+  "brightness": 0.6227952241897583,
+  "psnr_outside": 32.14173285166422,
+  "changed_frac": 0.2647134914319702
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.7112694382667542,
+  "psnr_outside": 31.62969946861267,
+  "changed_frac": 0.3277610496238426
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.7950769662857056,
+  "psnr_outside": 31.86579767862956,
+  "changed_frac": 0.2557611661683385
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.9233072400093079,
+  "psnr_outside": 40.230115254720054,
+  "changed_frac": 0.04769181616512346
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.22916666666666666,
+  "brightness": 0.9340939521789551,
+  "psnr_outside": 28.605863730112713,
+  "changed_frac": 0.025508676536779837
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.7083446383476257,
+  "psnr_outside": 30.3392436504364,
+  "changed_frac": 0.33765401957947533
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.125,
+  "brightness": 0.6855593919754028,
+  "psnr_outside": 28.101603110631306,
+  "changed_frac": 0.25750858008616256
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_011",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.125,
+  "brightness": 0.6855593919754028,
+  "psnr_outside": 28.101603110631306,
+  "changed_frac": 0.25750858008616256
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.5657117962837219,
+  "psnr_outside": 30.99372386932373,
+  "changed_frac": 0.3085367336194702
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.6293690204620361,
+  "psnr_outside": 31.312911987304688,
+  "changed_frac": 0.24513351377636317
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.005208333333333333,
+  "brightness": 1.086435079574585,
+  "psnr_outside": 38.02585538228353,
+  "changed_frac": 0.13302926271540638
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3072916666666667,
+  "brightness": 0.9072941541671753,
+  "psnr_outside": 36.35983165105184,
+  "changed_frac": 0.0014053156346450614
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.25,
+  "brightness": 0.5407128930091858,
+  "psnr_outside": 28.158080180486042,
+  "changed_frac": 0.40851056134259256
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2864583333333333,
+  "brightness": 0.4822787046432495,
+  "psnr_outside": 26.01765505472819,
+  "changed_frac": 0.48765281394675924
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_002",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2864583333333333,
+  "brightness": 0.4822787046432495,
+  "psnr_outside": 26.01765505472819,
+  "changed_frac": 0.48765281394675924
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.5480077266693115,
+  "psnr_outside": 35.607208569844566,
+  "changed_frac": 0.2507879312146348
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   190
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06315789473684211,
+  "brightness": 0.6335667967796326,
+  "psnr_outside": 34.66244272085336,
+  "changed_frac": 0.20911513977920226
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9472911357879639,
+  "psnr_outside": 38.52922852834066,
+  "changed_frac": 0.15232390729488168
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22395833333333334,
+  "brightness": 0.6796262860298157,
+  "psnr_outside": 37.06321875254313,
+  "changed_frac": 0.07846483772183642
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.5326977372169495,
+  "psnr_outside": 32.82585366566976,
+  "changed_frac": 0.33182880417309674
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.5158479809761047,
+  "psnr_outside": 32.74881394704183,
+  "changed_frac": 0.3328875004018776
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_006",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.5158479809761047,
+  "psnr_outside": 32.74881394704183,
+  "changed_frac": 0.3328875004018776
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.18585816025733948,
+  "psnr_outside": 19.59165422121684,
+  "changed_frac": 0.8015262305491255
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.13541666666666666,
+  "brightness": 0.2820321321487427,
+  "psnr_outside": 28.002926111221313,
+  "changed_frac": 0.4059747138631688
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.13020833333333334,
+  "brightness": 0.7097140550613403,
+  "psnr_outside": 34.388994773228966,
+  "changed_frac": 0.2906270596225566
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.4739583333333333,
+  "brightness": 0.6341667771339417,
+  "psnr_outside": 35.63243246078491,
+  "changed_frac": 0.20613556536136832
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4791666666666667,
+  "brightness": 0.2544476091861725,
+  "psnr_outside": 26.841383695602417,
+  "changed_frac": 0.5093732920203189
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4739583333333333,
+  "brightness": 0.244500994682312,
+  "psnr_outside": 25.03762125968933,
+  "changed_frac": 0.54852194452482
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_012",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4739583333333333,
+  "brightness": 0.244500994682312,
+  "psnr_outside": 25.03762125968933,
+  "changed_frac": 0.54852194452482
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.32210731506347656,
+  "psnr_outside": 26.74000382423401,
+  "changed_frac": 0.4847906921135545
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.057291666666666664,
+  "brightness": 0.4702841639518738,
+  "psnr_outside": 30.798945426940918,
+  "changed_frac": 0.2919258777006173
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.265625,
+  "brightness": 0.8078118562698364,
+  "psnr_outside": 39.293073972066246,
+  "changed_frac": 0.11807263535236624
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.4010416666666667,
+  "brightness": 0.7162243127822876,
+  "psnr_outside": 39.88632837931315,
+  "changed_frac": 0.09096021612975826
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4010416666666667,
+  "brightness": 0.3776784837245941,
+  "psnr_outside": 30.08358033498128,
+  "changed_frac": 0.3572829760641718
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4010416666666667,
+  "brightness": 0.4121313989162445,
+  "psnr_outside": 30.729198614756267,
+  "changed_frac": 0.3157828374164095
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_016",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4010416666666667,
+  "brightness": 0.4121313989162445,
+  "psnr_outside": 30.729198614756267,
+  "changed_frac": 0.3157828374164095
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.3592698574066162,
+  "psnr_outside": 35.84272241592407,
+  "changed_frac": 0.2181999300733025
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.4258052706718445,
+  "psnr_outside": 33.38849480946859,
+  "changed_frac": 0.16074173538773148
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.5915791392326355,
+  "psnr_outside": 34.8846066792806,
+  "changed_frac": 0.25180493264531895
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.23958333333333334,
+  "brightness": 0.915174126625061,
+  "psnr_outside": 41.25982062021891,
+  "changed_frac": 0.051802019032921816
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.28125,
+  "brightness": 0.256689190864563,
+  "psnr_outside": 35.349223136901855,
+  "changed_frac": 0.2225273980034722
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2760416666666667,
+  "brightness": 0.2487344890832901,
+  "psnr_outside": 35.20278819402059,
+  "changed_frac": 0.22329372829861113
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_hazard_001",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2760416666666667,
+  "brightness": 0.2487344890832901,
+  "psnr_outside": 35.20278819402059,
+  "changed_frac": 0.22329372829861113
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.9829503893852234,
+  "psnr_outside": 38.952906926472984,
+  "changed_frac": 0.005321361400462962
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.9086483716964722,
+  "psnr_outside": 37.00911808013916,
+  "changed_frac": 0.01074344336741255
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9810654520988464,
+  "psnr_outside": 37.62358903884888,
+  "changed_frac": 0.05176358949009773
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.16666666666666666,
+  "brightness": 0.9486882090568542,
+  "psnr_outside": 30.814420700073242,
+  "changed_frac": 0.021437154385288065
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.9701713919639587,
+  "psnr_outside": 37.80572191874186,
+  "changed_frac": 0.0068218717849794245
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.9702194929122925,
+  "psnr_outside": 37.994424184163414,
+  "changed_frac": 0.005846313978909465
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_016",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.9702194929122925,
+  "psnr_outside": 37.994424184163414,
+  "changed_frac": 0.005846313978909465
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.15625,
+  "brightness": 0.8583301901817322,
+  "psnr_outside": 32.267541567484535,
+  "changed_frac": 0.36293437942065326
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.7292686700820923,
+  "psnr_outside": 32.111535469690956,
+  "changed_frac": 0.25801168057163065
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22916666666666666,
+  "brightness": 0.9777939915657043,
+  "psnr_outside": 41.918732325236,
+  "changed_frac": 0.019954477318029837
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2552083333333333,
+  "brightness": 0.9611227512359619,
+  "psnr_outside": 36.24120314915975,
+  "changed_frac": 0.007107204861111111
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.25,
+  "brightness": 0.9658960700035095,
+  "psnr_outside": 40.318528493245445,
+  "changed_frac": 0.0028530795878343625
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.25,
+  "brightness": 0.9659954905509949,
+  "psnr_outside": 40.29981549580892,
+  "changed_frac": 0.0030989784272119343
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_flash_near_017",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.25,
+  "brightness": 0.9659954905509949,
+  "psnr_outside": 40.29981549580892,
+  "changed_frac": 0.0030989784272119343
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.9771002531051636,
+  "psnr_outside": 42.675506909688316,
+  "changed_frac": 0.0054883917663323045
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.4916697144508362,
+  "psnr_outside": 30.950860500335693,
+  "changed_frac": 0.27433544519997427
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9310992956161499,
+  "psnr_outside": 38.6980554262797,
+  "changed_frac": 0.18807368023405355
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.5729166666666666,
+  "brightness": 0.7689325213432312,
+  "psnr_outside": 36.19517469406128,
+  "changed_frac": 0.07289305635931072
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.08854166666666667,
+  "brightness": 0.9018471240997314,
+  "psnr_outside": 38.12962373097738,
+  "changed_frac": 0.02819346989133231
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.46875,
+  "brightness": 0.8736469149589539,
+  "psnr_outside": 37.796719551086426,
+  "changed_frac": 0.08518850067515431
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_006",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.46875,
+  "brightness": 0.8736469149589539,
+  "psnr_outside": 37.796719551086426,
+  "changed_frac": 0.08518850067515431
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.9808773994445801,
+  "psnr_outside": 41.23478349049886,
+  "changed_frac": 0.0033172481835133743
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.005208333333333333,
+  "brightness": 0.8897669911384583,
+  "psnr_outside": 31.73176638285319,
+  "changed_frac": 0.25612662358539096
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.949869692325592,
+  "psnr_outside": 38.90117232004801,
+  "changed_frac": 0.14846161265432103
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.265625,
+  "brightness": 0.9254648685455322,
+  "psnr_outside": 34.086686770121254,
+  "changed_frac": 0.09227762104552471
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9262653589248657,
+  "psnr_outside": 36.09553241729736,
+  "changed_frac": 0.011243278597608026
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9373732209205627,
+  "psnr_outside": 37.02125867207845,
+  "changed_frac": 0.04104877989969136
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_011",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9373732209205627,
+  "psnr_outside": 37.02125867207845,
+  "changed_frac": 0.04104877989969136
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9844168424606323,
+  "psnr_outside": 39.655409812927246,
+  "changed_frac": 0.0029417438271604934
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9144852757453918,
+  "psnr_outside": 31.000279506047566,
+  "changed_frac": 0.25699970261059674
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9616355299949646,
+  "psnr_outside": 36.250606536865234,
+  "changed_frac": 0.15856757772312244
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.19270833333333334,
+  "brightness": 0.9376816749572754,
+  "psnr_outside": 33.31633551915487,
+  "changed_frac": 0.08843969023276753
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9455264210700989,
+  "psnr_outside": 35.790708223978676,
+  "changed_frac": 0.044488349569187235
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9432944059371948,
+  "psnr_outside": 35.74839131037394,
+  "changed_frac": 0.09411721563143005
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_005",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9432944059371948,
+  "psnr_outside": 35.74839131037394,
+  "changed_frac": 0.09411721563143005
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "교집합",
+   "적색 플래시",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3177083333333333,
+  "brightness": 0.9626490473747253,
+  "psnr_outside": 36.414122581481934,
+  "changed_frac": 0.07329644097222222
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.6625160574913025,
+  "psnr_outside": 26.042824347813923,
+  "changed_frac": 0.4206281748328189
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9257555603981018,
+  "psnr_outside": 33.66412846247355,
+  "changed_frac": 0.2062310112847222
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3697916666666667,
+  "brightness": 0.8719373345375061,
+  "psnr_outside": 33.88672351837158,
+  "changed_frac": 0.08739078976980452
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.7129466533660889,
+  "psnr_outside": 29.112428029378254,
+  "changed_frac": 0.41490292647247934
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.14583333333333334,
+  "brightness": 0.7427642345428467,
+  "psnr_outside": 29.39085038503011,
+  "changed_frac": 0.3316836259002058
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_010",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.14583333333333334,
+  "brightness": 0.7427642345428467,
+  "psnr_outside": 29.39085038503011,
+  "changed_frac": 0.3316836259002058
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.6060891151428223,
+  "psnr_outside": 31.800777117411297,
+  "changed_frac": 0.3363961427790638
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.7487584948539734,
+  "psnr_outside": 36.70204496383667,
+  "changed_frac": 0.08829225139853396
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9977909326553345,
+  "psnr_outside": 39.472869237264,
+  "changed_frac": 0.11013103218235597
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.203125,
+  "brightness": 0.8507853746414185,
+  "psnr_outside": 33.341439723968506,
+  "changed_frac": 0.048380533854166664
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.5682446360588074,
+  "psnr_outside": 32.98493576049805,
+  "changed_frac": 0.25279330029899694
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.14583333333333334,
+  "brightness": 0.5760571360588074,
+  "psnr_outside": 30.770246982574463,
+  "changed_frac": 0.20583666891718108
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_000",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.14583333333333334,
+  "brightness": 0.5760571360588074,
+  "psnr_outside": 30.770246982574463,
+  "changed_frac": 0.20583666891718108
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9775216579437256,
+  "psnr_outside": 42.23506418863932,
+  "changed_frac": 0.004297327112268518
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.5301846861839294,
+  "psnr_outside": 24.7944757938385,
+  "changed_frac": 0.49783689396862146
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9372162222862244,
+  "psnr_outside": 35.97767559687296,
+  "changed_frac": 0.1895674089345422
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.5208333333333334,
+  "brightness": 0.8740948438644409,
+  "psnr_outside": 33.400118350982666,
+  "changed_frac": 0.03395061728395061
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9122423529624939,
+  "psnr_outside": 35.88719129562378,
+  "changed_frac": 0.06181756164801955
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9169893860816956,
+  "psnr_outside": 37.38024934132894,
+  "changed_frac": 0.09403558424961421
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_017",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9169893860816956,
+  "psnr_outside": 37.38024934132894,
+  "changed_frac": 0.09403558424961421
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.11458333333333333,
+  "brightness": 0.7920305132865906,
+  "psnr_outside": 27.82154115041097,
+  "changed_frac": 0.4667029361175412
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.8436699509620667,
+  "psnr_outside": 33.21187766393026,
+  "changed_frac": 0.1602828414351852
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9624064564704895,
+  "psnr_outside": 37.94210306803385,
+  "changed_frac": 0.07794792269483027
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.13541666666666666,
+  "brightness": 0.9239700436592102,
+  "psnr_outside": 27.7877410252889,
+  "changed_frac": 0.03278517232510288
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 0.9008030295372009,
+  "psnr_outside": 34.66259717941284,
+  "changed_frac": 0.22450312861689817
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.18229166666666666,
+  "brightness": 0.907833993434906,
+  "psnr_outside": 33.945616722106934,
+  "changed_frac": 0.15430868015367796
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_016",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.18229166666666666,
+  "brightness": 0.907833993434906,
+  "psnr_outside": 33.945616722106934,
+  "changed_frac": 0.15430868015367796
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9850027561187744,
+  "psnr_outside": 41.015195528666176,
+  "changed_frac": 0.0005890018164866255
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   190
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.021052631578947368,
+  "brightness": 0.7259316444396973,
+  "psnr_outside": 30.930605594928448,
+  "changed_frac": 0.23221204853691832
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9613860845565796,
+  "psnr_outside": 32.23665523529053,
+  "changed_frac": 0.3097770282761059
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3177083333333333,
+  "brightness": 0.9235379695892334,
+  "psnr_outside": 33.45006640752157,
+  "changed_frac": 0.08530152874228396
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9371291995048523,
+  "psnr_outside": 35.822455088297524,
+  "changed_frac": 0.10224845478073559
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.9334828853607178,
+  "psnr_outside": 35.9335511525472,
+  "changed_frac": 0.12314809791345165
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_hazard_001",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.9334828853607178,
+  "psnr_outside": 35.9335511525472,
+  "changed_frac": 0.12314809791345165
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.15104166666666666,
+  "brightness": 0.7443756461143494,
+  "psnr_outside": 30.934223413467407,
+  "changed_frac": 0.421008200311857
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   190
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.05263157894736842,
+  "brightness": 0.5998644232749939,
+  "psnr_outside": 28.386034965515137,
+  "changed_frac": 0.4631009151679724
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.296875,
+  "brightness": 0.9494819045066833,
+  "psnr_outside": 37.97142998377482,
+  "changed_frac": 0.18924565570344654
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3958333333333333,
+  "brightness": 0.8779907822608948,
+  "psnr_outside": 37.901707331339516,
+  "changed_frac": 0.08943283018261317
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.390625,
+  "brightness": 0.7498262524604797,
+  "psnr_outside": 31.957972367604572,
+  "changed_frac": 0.2775065104166667
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4895833333333333,
+  "brightness": 0.8465220928192139,
+  "psnr_outside": 35.651096185048424,
+  "changed_frac": 0.2020612803015689
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_018",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.4895833333333333,
+  "brightness": 0.8465220928192139,
+  "psnr_outside": 35.651096185048424,
+  "changed_frac": 0.2020612803015689
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9659640789031982,
+  "psnr_outside": 42.64698791503906,
+  "changed_frac": 0.00019290123456790122
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9660801887512207,
+  "psnr_outside": 42.93918037414551,
+  "changed_frac": 1.3563368055555555e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9513454437255859,
+  "psnr_outside": 39.97223313649496,
+  "changed_frac": 0.00011453510802469137
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9513483643531799,
+  "psnr_outside": 39.97225125630697,
+  "changed_frac": 2.863377700617284e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9512741565704346,
+  "psnr_outside": 39.962809562683105,
+  "changed_frac": 3.918306327160494e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_red_flash_near_011",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9512741565704346,
+  "psnr_outside": 39.962809562683105,
+  "changed_frac": 3.918306327160494e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.975356936454773,
+  "psnr_outside": 38.454513231913246,
+  "changed_frac": 0.00249365033436214
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.8240607380867004,
+  "psnr_outside": 32.7830696105957,
+  "changed_frac": 0.155969439220036
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.8716450333595276,
+  "psnr_outside": 32.201353549957275,
+  "changed_frac": 0.2765477812339249
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9501029849052429,
+  "psnr_outside": 35.783000787099205,
+  "changed_frac": 0.006431045846193416
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9575466513633728,
+  "psnr_outside": 37.05345853169759,
+  "changed_frac": 0.004391517168209877
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9575490951538086,
+  "psnr_outside": 37.08932145436605,
+  "changed_frac": 0.004197862413194445
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_005",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9575490951538086,
+  "psnr_outside": 37.08932145436605,
+  "changed_frac": 0.004197862413194445
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.24479166666666666,
+  "brightness": 0.9875958561897278,
+  "psnr_outside": 39.51838397979736,
+  "changed_frac": 0.0015070408950617284
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.24479166666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9474480748176575,
+  "psnr_outside": 30.079103310902912,
+  "changed_frac": 0.3645564577707048
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.23958333333333334,
+  "brightness": 0.9796684980392456,
+  "psnr_outside": 34.64324458440145,
+  "changed_frac": 0.00437720027970679
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.25,
+  "brightness": 0.19187700748443604,
+  "psnr_outside": 9.416192213694254,
+  "changed_frac": 0.980896498440715
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.5475956797599792,
+  "psnr_outside": 16.24153693517049,
+  "changed_frac": 0.6101066683545524
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_012",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.5475956797599792,
+  "psnr_outside": 16.24153693517049,
+  "changed_frac": 0.6101066683545524
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.16666666666666666,
+  "brightness": 0.21898849308490753,
+  "psnr_outside": 16.851152181625366,
+  "changed_frac": 0.8891900458944186
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3333333333333333,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.10416666666666667,
+  "brightness": 0.6411433815956116,
+  "psnr_outside": 33.028573989868164,
+  "changed_frac": 0.5480610411844136
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.34375,
+  "brightness": 0.9580782651901245,
+  "psnr_outside": 39.67522700627645,
+  "changed_frac": 0.0008650414737654321
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2708333333333333,
+  "brightness": 0.10060368478298187,
+  "psnr_outside": 21.860565662384033,
+  "changed_frac": 0.7462831348058127
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3177083333333333,
+  "brightness": 0.09312816709280014,
+  "psnr_outside": 20.198623180389404,
+  "changed_frac": 0.8013064537519288
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_000",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3177083333333333,
+  "brightness": 0.09312816709280014,
+  "psnr_outside": 20.198623180389404,
+  "changed_frac": 0.8013064537519288
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.0625,
+  "brightness": 0.7055527567863464,
+  "psnr_outside": 26.016062259674072,
+  "changed_frac": 0.5528232904128088
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.265625,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.8581826686859131,
+  "psnr_outside": 29.060384432474773,
+  "changed_frac": 0.3098300258809156
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.9465522766113281,
+  "psnr_outside": 35.16940959294637,
+  "changed_frac": 0.00802047164351852
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3541666666666667,
+  "brightness": 0.2907923758029938,
+  "psnr_outside": 21.090701421101887,
+  "changed_frac": 0.7810814625932356
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3333333333333333,
+  "brightness": 0.3595665395259857,
+  "psnr_outside": 23.41188097000122,
+  "changed_frac": 0.5552840370209619
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_014",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3333333333333333,
+  "brightness": 0.3595665395259857,
+  "psnr_outside": 23.41188097000122,
+  "changed_frac": 0.5552840370209619
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.5928382277488708,
+  "psnr_outside": 26.59722312291463,
+  "changed_frac": 0.4015332131719393
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.21875,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.18229166666666666,
+  "brightness": 0.8759487867355347,
+  "psnr_outside": 31.486510753631592,
+  "changed_frac": 0.43308462135095177
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.22395833333333334,
+  "brightness": 0.9488264918327332,
+  "psnr_outside": 29.396087964375813,
+  "changed_frac": 0.010356385030864198
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22916666666666666,
+  "brightness": 0.38189682364463806,
+  "psnr_outside": 22.999760309855144,
+  "changed_frac": 0.8894716113683128
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22395833333333334,
+  "brightness": 0.3756919205188751,
+  "psnr_outside": 21.286291281382244,
+  "changed_frac": 0.9728983812371399
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_018",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22395833333333334,
+  "brightness": 0.3756919205188751,
+  "psnr_outside": 21.286291281382244,
+  "changed_frac": 0.9728983812371399
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.6026955842971802,
+  "psnr_outside": 23.970635016759235,
+  "changed_frac": 0.7066735789609053
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.078125,
+  "brightness": 0.8440917730331421,
+  "psnr_outside": 30.81894302368164,
+  "changed_frac": 0.2483754099151235
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.11458333333333333,
+  "brightness": 0.8894074559211731,
+  "psnr_outside": 36.01360686620077,
+  "changed_frac": 0.02797821421682099
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.18229166666666666,
+  "brightness": 0.5075575709342957,
+  "psnr_outside": 23.45404322942098,
+  "changed_frac": 0.596044720936214
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 0.552950918674469,
+  "psnr_outside": 25.46457322438558,
+  "changed_frac": 0.41245524088541674
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_003",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 0.552950918674469,
+  "psnr_outside": 25.46457322438558,
+  "changed_frac": 0.41245524088541674
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.7202020287513733,
+  "psnr_outside": 24.92997097969055,
+  "changed_frac": 0.5612936137635031
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.19270833333333334,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.9566357731819153,
+  "psnr_outside": 35.209051767985024,
+  "changed_frac": 0.23283555772569445
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.4270833333333333,
+  "brightness": 0.887636125087738,
+  "psnr_outside": 35.74027760823568,
+  "changed_frac": 0.1161157427501286
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.20833333333333334,
+  "brightness": 0.20414219796657562,
+  "psnr_outside": 16.061233123143513,
+  "changed_frac": 0.8677224995177469
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.3030824661254883,
+  "psnr_outside": 17.80676245689392,
+  "changed_frac": 0.5646997773598251
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_017",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.3030824661254883,
+  "psnr_outside": 17.80676245689392,
+  "changed_frac": 0.5646997773598251
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.16666666666666666,
+  "brightness": 0.4669165313243866,
+  "psnr_outside": 27.82173530260722,
+  "changed_frac": 0.5740394121334876
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3541666666666667,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.109375,
+  "brightness": 0.9265168905258179,
+  "psnr_outside": 34.036667823791504,
+  "changed_frac": 0.4827644756301441
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3541666666666667,
+  "brightness": 0.9651651382446289,
+  "psnr_outside": 42.48843765258789,
+  "changed_frac": 4.621592078189301e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.34375,
+  "brightness": 0.2014317661523819,
+  "psnr_outside": 24.98682451248169,
+  "changed_frac": 0.6997748480902778
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.359375,
+  "brightness": 0.19197286665439606,
+  "psnr_outside": 24.98340876897176,
+  "changed_frac": 0.6996919608410493
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_hazard_009",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.359375,
+  "brightness": 0.19197286665439606,
+  "psnr_outside": 24.98340876897176,
+  "changed_frac": 0.6996919608410493
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.7869472503662109,
+  "psnr_outside": 33.717236042022705,
+  "changed_frac": 0.4025323812853652
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.0625,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 0.6590046882629395,
+  "psnr_outside": 35.38372643788656,
+  "changed_frac": 0.17012783725565847
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.8912660479545593,
+  "psnr_outside": 39.78397035598755,
+  "changed_frac": 0.01113652986754115
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.0625,
+  "brightness": 0.9638476371765137,
+  "psnr_outside": 41.15990670522054,
+  "changed_frac": 7.334265689300412e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.0625,
+  "brightness": 0.9638358950614929,
+  "psnr_outside": 41.18272018432617,
+  "changed_frac": 7.610556520061728e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_009",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.0625,
+  "brightness": 0.9638358950614929,
+  "psnr_outside": 41.18272018432617,
+  "changed_frac": 7.610556520061728e-05
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.9821312427520752,
+  "psnr_outside": 41.096336682637535,
+  "changed_frac": 0.0006427529417438271
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9823544025421143,
+  "psnr_outside": 41.186631520589195,
+  "changed_frac": 0.00048652303562242796
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3177083333333333,
+  "brightness": 0.9210759997367859,
+  "psnr_outside": 36.763792991638184,
+  "changed_frac": 0.00401952924061214
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.9703583121299744,
+  "psnr_outside": 39.26078796386719,
+  "changed_frac": 0.0006394876864711934
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.9703118205070496,
+  "psnr_outside": 39.255659421284996,
+  "changed_frac": 0.0005711684992283951
+ },
+ {
+  "set": "flash",
+  "id": "val_lum_ext_near_008",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.9703118205070496,
+  "psnr_outside": 39.255659421284996,
+  "changed_frac": 0.0005711684992283951
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장",
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3229166666666667,
+  "brightness": 0.9865737557411194,
+  "psnr_outside": 42.533067067464195,
+  "changed_frac": 0.0016831135063014402
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3645833333333333,
+  "brightness": 0.9238991141319275,
+  "psnr_outside": 35.70924627780914,
+  "changed_frac": 0.08662697120949071
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9864553809165955,
+  "psnr_outside": 31.0322748819987,
+  "changed_frac": 0.5109903469007201
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.7447916666666666,
+  "brightness": 0.8696606755256653,
+  "psnr_outside": 39.173336029052734,
+  "changed_frac": 0.05827124324845679
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.1427542269229889,
+  "psnr_outside": 9.784923513730368,
+  "changed_frac": 0.9140403967335392
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.11458333333333333,
+  "brightness": 0.10735298693180084,
+  "psnr_outside": 9.7721958955129,
+  "changed_frac": 0.9140501924993569
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_005",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.11458333333333333,
+  "brightness": 0.10735298693180084,
+  "psnr_outside": 9.7721958955129,
+  "changed_frac": 0.9140501924993569
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9881106019020081,
+  "psnr_outside": 41.00141525268555,
+  "changed_frac": 0.002644605597350823
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 0.5656260251998901,
+  "psnr_outside": 24.082523147265118,
+  "changed_frac": 0.41964884942451125
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8837444186210632,
+  "psnr_outside": 16.93074941635132,
+  "changed_frac": 0.6147616665059156
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.71875,
+  "brightness": 0.9141706824302673,
+  "psnr_outside": 23.098540782928467,
+  "changed_frac": 0.13603103700488683
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8866772651672363,
+  "psnr_outside": 27.555756727854412,
+  "changed_frac": 0.5804905518582819
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9152382612228394,
+  "psnr_outside": 30.106939156850178,
+  "changed_frac": 0.551416216563786
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_015",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9152382612228394,
+  "psnr_outside": 30.106939156850178,
+  "changed_frac": 0.551416216563786
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3072916666666667,
+  "brightness": 0.9798845648765564,
+  "psnr_outside": 41.60378456115723,
+  "changed_frac": 0.010017552002957819
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.3072916666666667,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.296875,
+  "brightness": 0.9762653708457947,
+  "psnr_outside": 42.230475425720215,
+  "changed_frac": 0.03715383270640433
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.34375,
+  "brightness": 0.9322705268859863,
+  "psnr_outside": 32.129976749420166,
+  "changed_frac": 0.04055447048611111
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.28125,
+  "brightness": 0.8715337514877319,
+  "psnr_outside": 31.872326056162517,
+  "changed_frac": 0.017745155365869344
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2760416666666667,
+  "brightness": 0.859743058681488,
+  "psnr_outside": 31.881051858266193,
+  "changed_frac": 0.10520376197595165
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_001",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2760416666666667,
+  "brightness": 0.859743058681488,
+  "psnr_outside": 31.881051858266193,
+  "changed_frac": 0.10520376197595165
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장",
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.19270833333333334,
+  "brightness": 0.9466410279273987,
+  "psnr_outside": 35.11518955230713,
+  "changed_frac": 0.21024250297389405
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장",
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.19791666666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9771109223365784,
+  "psnr_outside": 33.350982666015625,
+  "changed_frac": 0.5073968078864456
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.7083333333333334,
+  "brightness": 0.8714298009872437,
+  "psnr_outside": 37.063456535339355,
+  "changed_frac": 0.10222886324909979
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.19791666666666666,
+  "brightness": 0.4800805449485779,
+  "psnr_outside": 17.980986436208088,
+  "changed_frac": 0.9235269679944701
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.19791666666666666,
+  "brightness": 0.4728984236717224,
+  "psnr_outside": 17.98993682861328,
+  "changed_frac": 0.9230904284818672
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_006",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.19791666666666666,
+  "brightness": 0.4728984236717224,
+  "psnr_outside": 17.98993682861328,
+  "changed_frac": 0.9230904284818672
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 0.9837002754211426,
+  "psnr_outside": 40.220730463663735,
+  "changed_frac": 0.003126356336805556
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.1875,
+  "brightness": 0.8327398896217346,
+  "psnr_outside": 29.33734385172526,
+  "changed_frac": 0.31327587488747427
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8793733716011047,
+  "psnr_outside": 28.965676307678223,
+  "changed_frac": 0.47948540581597215
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.859375,
+  "brightness": 0.8584172129631042,
+  "psnr_outside": 33.89711491266886,
+  "changed_frac": 0.21041053803369344
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.15104166666666666,
+  "brightness": 0.8722394704818726,
+  "psnr_outside": 32.06829516092936,
+  "changed_frac": 0.2198534051086677
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22395833333333334,
+  "brightness": 0.8369638919830322,
+  "psnr_outside": 31.198367913564045,
+  "changed_frac": 0.34035966033307613
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_002",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.22395833333333334,
+  "brightness": 0.8369638919830322,
+  "psnr_outside": 31.198367913564045,
+  "changed_frac": 0.34035966033307613
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9774956703186035,
+  "psnr_outside": 43.09805425008138,
+  "changed_frac": 0.003596301922582305
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8827434778213501,
+  "psnr_outside": 32.735828240712486,
+  "changed_frac": 0.36399156860853915
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.9479166666666666,
+  "brightness": 0.8517324924468994,
+  "psnr_outside": 35.93882433573405,
+  "changed_frac": 0.11559179486561212
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8695041537284851,
+  "psnr_outside": 33.354241689046226,
+  "changed_frac": 0.06872458124356996
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8554335236549377,
+  "psnr_outside": 38.822568575541176,
+  "changed_frac": 0.13540109391075103
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_000",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8554335236549377,
+  "psnr_outside": 38.822568575541176,
+  "changed_frac": 0.13540109391075103
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9821012616157532,
+  "psnr_outside": 41.9487361907959,
+  "changed_frac": 0.0019254959169238684
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8110960721969604,
+  "psnr_outside": 30.11956246693929,
+  "changed_frac": 0.6108682263535237
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.8229166666666666,
+  "brightness": 0.8602702617645264,
+  "psnr_outside": 39.66367753346761,
+  "changed_frac": 0.11234512643068416
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8660768866539001,
+  "psnr_outside": 30.9681339263916,
+  "changed_frac": 0.0991653002829218
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8120464086532593,
+  "psnr_outside": 30.987773895263672,
+  "changed_frac": 0.3013014302822788
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_013",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8120464086532593,
+  "psnr_outside": 30.987773895263672,
+  "changed_frac": 0.3013014302822788
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.265625,
+  "brightness": 0.9760845899581909,
+  "psnr_outside": 41.46129926045736,
+  "changed_frac": 0.0058764547968107
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.22916666666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8341864943504333,
+  "psnr_outside": 35.69116751352946,
+  "changed_frac": 0.25900557404192387
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.8072916666666666,
+  "brightness": 0.8267619013786316,
+  "psnr_outside": 36.333657105763756,
+  "changed_frac": 0.05613903155542697
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "적색 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.28125,
+  "brightness": 0.8602699637413025,
+  "psnr_outside": 33.19639619191488,
+  "changed_frac": 0.08172155309606481
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8000234365463257,
+  "psnr_outside": 33.21414613723755,
+  "changed_frac": 0.21123514057677464
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_hazard_004",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8000234365463257,
+  "psnr_outside": 33.21414613723755,
+  "changed_frac": 0.21123514057677464
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9883823990821838,
+  "psnr_outside": 40.244642893473305,
+  "changed_frac": 0.000933863007973251
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.987221896648407,
+  "psnr_outside": 38.68276564280192,
+  "changed_frac": 0.04246188191229424
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 연장"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9593762755393982,
+  "psnr_outside": 35.90910530090332,
+  "changed_frac": 0.02892739880722736
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9825139045715332,
+  "psnr_outside": 38.81948312123617,
+  "changed_frac": 0.0016032403388631688
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9825278520584106,
+  "psnr_outside": 38.86346562703451,
+  "changed_frac": 0.0014078273694701647
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_018",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9825278520584106,
+  "psnr_outside": 38.86346562703451,
+  "changed_frac": 0.0014078273694701647
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9819503426551819,
+  "psnr_outside": 39.405503273010254,
+  "changed_frac": 0.014038085937499998
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9511589407920837,
+  "psnr_outside": 26.133020559946697,
+  "changed_frac": 0.2619814774627058
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.9421301484107971,
+  "psnr_outside": 21.13441340128581,
+  "changed_frac": 0.07020148132073045
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9758645296096802,
+  "psnr_outside": 37.77698675791422,
+  "changed_frac": 0.012278866865997941
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9758532047271729,
+  "psnr_outside": 37.84260686238607,
+  "changed_frac": 0.011541923868312758
+ },
+ {
+  "set": "flash",
+  "id": "val_red_ext_near_019",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9758532047271729,
+  "psnr_outside": 37.84260686238607,
+  "changed_frac": 0.011541923868312758
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.3449490964412689,
+  "psnr_outside": 24.35551865895589,
+  "changed_frac": 0.6729269145447531
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.21354166666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.6624727249145508,
+  "psnr_outside": 40.411778132120766,
+  "changed_frac": 0.2772061069315844
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.11458333333333333,
+  "brightness": 0.8314737677574158,
+  "psnr_outside": 36.268040127224396,
+  "changed_frac": 0.0018272870852623455
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.4743470847606659,
+  "psnr_outside": 39.451514350043404,
+  "changed_frac": 0.24983799310378088
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.4383036196231842,
+  "psnr_outside": 36.42849265204536,
+  "changed_frac": 0.33310903541345166
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_006",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.4383036196231842,
+  "psnr_outside": 36.42849265204536,
+  "changed_frac": 0.33310903541345166
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.5871672630310059,
+  "psnr_outside": 33.01857482062446,
+  "changed_frac": 0.2699479468074846
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.3548455536365509,
+  "psnr_outside": 43.04850811428494,
+  "changed_frac": 0.25098334418402773
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.7486972212791443,
+  "psnr_outside": 39.195391760932075,
+  "changed_frac": 0.08342551400141461
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.078125,
+  "brightness": 0.31142425537109375,
+  "psnr_outside": 41.223121643066406,
+  "changed_frac": 0.17766982341499482
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.3020719885826111,
+  "psnr_outside": 39.69945081075033,
+  "changed_frac": 0.19069944782021606
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_012",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.07291666666666667,
+  "brightness": 0.3020719885826111,
+  "psnr_outside": 39.69945081075033,
+  "changed_frac": 0.19069944782021606
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.49221378564834595,
+  "psnr_outside": 36.64258003234863,
+  "changed_frac": 0.5008241001961163
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.109375,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 1.015520691871643,
+  "psnr_outside": 44.10562678745815,
+  "changed_frac": 0.41682113835841045
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.8418437242507935,
+  "psnr_outside": 39.86576407296317,
+  "changed_frac": 0.07451287414801955
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.109375,
+  "brightness": 0.40701618790626526,
+  "psnr_outside": 40.883614676339285,
+  "changed_frac": 0.41680380738811723
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.109375,
+  "brightness": 0.39025530219078064,
+  "psnr_outside": 37.14612715584891,
+  "changed_frac": 0.5000944412294238
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_019",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.109375,
+  "brightness": 0.39025530219078064,
+  "psnr_outside": 37.14612715584891,
+  "changed_frac": 0.5000944412294238
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.8172641396522522,
+  "psnr_outside": NaN,
+  "changed_frac": 0.24759476273148148
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 1.0,
+  "psnr_outside": NaN,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.4054807126522064,
+  "psnr_outside": NaN,
+  "changed_frac": 0.3332692840952932
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.785129189491272,
+  "psnr_outside": NaN,
+  "changed_frac": 0.00014819235468106995
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.20161749422550201,
+  "psnr_outside": NaN,
+  "changed_frac": 0.11016770351080246
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.20027035474777222,
+  "psnr_outside": NaN,
+  "changed_frac": 0.11022522223829732
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_007",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.20027035474777222,
+  "psnr_outside": NaN,
+  "changed_frac": 0.11022522223829732
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.43461641669273376,
+  "psnr_outside": NaN,
+  "changed_frac": 0.1944725758744856
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 1.0,
+  "psnr_outside": NaN,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.42190107703208923,
+  "psnr_outside": NaN,
+  "changed_frac": 0.2441828221450617
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.015625,
+  "brightness": 0.9051243662834167,
+  "psnr_outside": NaN,
+  "changed_frac": 0.019640259291409463
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.5021180510520935,
+  "psnr_outside": NaN,
+  "changed_frac": 0.1414377973894033
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.49913889169692993,
+  "psnr_outside": NaN,
+  "changed_frac": 0.15247611842528294
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_004",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.49913889169692993,
+  "psnr_outside": NaN,
+  "changed_frac": 0.15247611842528294
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 0.6519696116447449,
+  "psnr_outside": 40.34672491891043,
+  "changed_frac": 0.24111423570923354
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.15104166666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.8521183729171753,
+  "psnr_outside": 40.45425469534738,
+  "changed_frac": 0.3300070429044496
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.8818937540054321,
+  "psnr_outside": 30.49315779549735,
+  "changed_frac": 0.012355223604681073
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.5760716795921326,
+  "psnr_outside": 38.84271022251674,
+  "changed_frac": 0.4190505541891718
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.5065988302230835,
+  "psnr_outside": 38.80544771466936,
+  "changed_frac": 0.4192482277199074
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_000",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.5065988302230835,
+  "psnr_outside": 38.80544771466936,
+  "changed_frac": 0.4192482277199074
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.6949638724327087,
+  "psnr_outside": 27.26860788133409,
+  "changed_frac": 0.5154803240740741
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9268856644630432,
+  "psnr_outside": 42.66004096137153,
+  "changed_frac": 0.16689724392361113
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.9483908414840698,
+  "psnr_outside": 37.05549844106039,
+  "changed_frac": 0.03150695047260802
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.7271596193313599,
+  "psnr_outside": 40.27173190646701,
+  "changed_frac": 0.2501916453671553
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.6605533957481384,
+  "psnr_outside": 37.20752143859863,
+  "changed_frac": 0.333642779063786
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_011",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.6605533957481384,
+  "psnr_outside": 37.20752143859863,
+  "changed_frac": 0.333642779063786
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.5206056833267212,
+  "psnr_outside": NaN,
+  "changed_frac": 0.33066888503086417
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.057291666666666664,
+  "brightness": 1.0,
+  "psnr_outside": NaN,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.5281603336334229,
+  "psnr_outside": NaN,
+  "changed_frac": 0.33350212191358025
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.7996375560760498,
+  "psnr_outside": NaN,
+  "changed_frac": 0.16509206010480967
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.23512284457683563,
+  "psnr_outside": NaN,
+  "changed_frac": 0.25002561969521603
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08854166666666667,
+  "brightness": 0.23090478777885437,
+  "psnr_outside": NaN,
+  "changed_frac": 0.3304051528742284
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_hazard_018",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08854166666666667,
+  "brightness": 0.23090478777885437,
+  "psnr_outside": NaN,
+  "changed_frac": 0.3304051528742284
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 1.001686453819275,
+  "psnr_outside": 34.131790002187095,
+  "changed_frac": 0.3716561274273405
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.6766643524169922,
+  "psnr_outside": 32.83147851626078,
+  "changed_frac": 0.3284369574652778
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.817509114742279,
+  "psnr_outside": 39.94506676991781,
+  "changed_frac": 0.0009637526523919752
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9674543738365173,
+  "psnr_outside": 41.22346496582031,
+  "changed_frac": 0.00017305852944958847
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9674595594406128,
+  "psnr_outside": 41.24009418487549,
+  "changed_frac": 0.0001620068962191358
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_002",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.010416666666666666,
+  "brightness": 0.9674595594406128,
+  "psnr_outside": 41.24009418487549,
+  "changed_frac": 0.0001620068962191358
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.5518391728401184,
+  "psnr_outside": 29.120864629745483,
+  "changed_frac": 0.41205311213991774
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08854166666666667,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 0.9772456884384155,
+  "psnr_outside": 37.80064074198405,
+  "changed_frac": 0.13676094714506173
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08333333333333333,
+  "brightness": 0.961563766002655,
+  "psnr_outside": 38.309024492899574,
+  "changed_frac": 0.002279399353780864
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.971137523651123,
+  "psnr_outside": 38.27048524220785,
+  "changed_frac": 0.0013103720582561729
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08854166666666667,
+  "brightness": 0.9711233973503113,
+  "psnr_outside": 38.272622426350914,
+  "changed_frac": 0.001313134966563786
+ },
+ {
+  "set": "flash",
+  "id": "val_scene_near_001",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.08854166666666667,
+  "brightness": 0.9711233973503113,
+  "psnr_outside": 38.272622426350914,
+  "changed_frac": 0.001313134966563786
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.33982783555984497,
+  "psnr_outside": NaN,
+  "changed_frac": 0.4107851884002058
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.3995871841907501,
+  "psnr_outside": NaN,
+  "changed_frac": 0.3290696634677212
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.761428952217102,
+  "psnr_outside": NaN,
+  "changed_frac": 0.26940541208526236
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.328125,
+  "brightness": 0.9593685269355774,
+  "psnr_outside": NaN,
+  "changed_frac": 0.0031303751125257196
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3854166666666667,
+  "brightness": 0.3081853687763214,
+  "psnr_outside": NaN,
+  "changed_frac": 0.48956851409786517
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.328125,
+  "brightness": 0.29497256875038147,
+  "psnr_outside": NaN,
+  "changed_frac": 0.48963407037680046
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_014",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.328125,
+  "brightness": 0.29497256875038147,
+  "psnr_outside": NaN,
+  "changed_frac": 0.48963407037680046
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.3693792521953583,
+  "psnr_outside": 31.370054960250854,
+  "changed_frac": 0.4790682066615226
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 0.4461126923561096,
+  "psnr_outside": 36.92704677581787,
+  "changed_frac": 0.22580948189943414
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.3783894181251526,
+  "psnr_outside": 39.90964221954346,
+  "changed_frac": 0.28566789038387347
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.19270833333333334,
+  "brightness": 0.6493145227432251,
+  "psnr_outside": 34.87462615966797,
+  "changed_frac": 0.12093927830825618
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3229166666666667,
+  "brightness": 0.27690091729164124,
+  "psnr_outside": 35.39066433906555,
+  "changed_frac": 0.4173875345614711
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3072916666666667,
+  "brightness": 0.25871551036834717,
+  "psnr_outside": 32.60408675670624,
+  "changed_frac": 0.5000828872492284
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_007",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3072916666666667,
+  "brightness": 0.25871551036834717,
+  "psnr_outside": 32.60408675670624,
+  "changed_frac": 0.5000828872492284
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.378000944852829,
+  "psnr_outside": 27.290492057800293,
+  "changed_frac": 0.621921115451389
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.6006945371627808,
+  "psnr_outside": 34.61203458574083,
+  "changed_frac": 0.22361648622363683
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.9219030141830444,
+  "psnr_outside": 39.10409503512912,
+  "changed_frac": 0.31519584498778297
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.328125,
+  "brightness": 0.7144730091094971,
+  "psnr_outside": 38.82981194390191,
+  "changed_frac": 0.16744756502379113
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3020833333333333,
+  "brightness": 0.47665607929229736,
+  "psnr_outside": 33.328798082139755,
+  "changed_frac": 0.4045078607253086
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3385416666666667,
+  "brightness": 0.4359535574913025,
+  "psnr_outside": 33.28215969933404,
+  "changed_frac": 0.4045312198591821
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_018",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3385416666666667,
+  "brightness": 0.4359535574913025,
+  "psnr_outside": 33.28215969933404,
+  "changed_frac": 0.4045312198591821
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.5604532957077026,
+  "psnr_outside": 24.98496115207672,
+  "changed_frac": 0.5769374517746914
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   190
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.5865972638130188,
+  "psnr_outside": 29.133387804031372,
+  "changed_frac": 0.5380954434502612
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9072390198707581,
+  "psnr_outside": 33.24736702442169,
+  "changed_frac": 0.38513158476401754
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.328125,
+  "brightness": 0.9072688817977905,
+  "psnr_outside": 29.461861848831177,
+  "changed_frac": 0.08684021749614197
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.24479166666666666,
+  "brightness": 0.7141157388687134,
+  "psnr_outside": 30.806851387023926,
+  "changed_frac": 0.5031597624099794
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.265625,
+  "brightness": 0.5851256251335144,
+  "psnr_outside": 24.213587999343872,
+  "changed_frac": 0.6654823836966307
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_015",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.265625,
+  "brightness": 0.5851256251335144,
+  "psnr_outside": 24.213587999343872,
+  "changed_frac": 0.6654823836966307
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.046875,
+  "brightness": 0.4064673185348511,
+  "psnr_outside": 26.08023166656494,
+  "changed_frac": 0.5143352241673096
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.6659488081932068,
+  "psnr_outside": 35.831091986762154,
+  "changed_frac": 0.15324872805748457
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 1.0493569374084473,
+  "psnr_outside": 41.0932740105523,
+  "changed_frac": 0.14271124694573045
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.28125,
+  "brightness": 0.884742021560669,
+  "psnr_outside": 38.78163486056857,
+  "changed_frac": 0.02440527142811214
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2864583333333333,
+  "brightness": 0.6451843976974487,
+  "psnr_outside": 36.682261572943794,
+  "changed_frac": 0.2906936205954218
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.6179922223091125,
+  "psnr_outside": 32.42027452256944,
+  "changed_frac": 0.43782225557806065
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_008",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.6179922223091125,
+  "psnr_outside": 32.42027452256944,
+  "changed_frac": 0.43782225557806065
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.026041666666666668,
+  "brightness": 0.2705632448196411,
+  "psnr_outside": 22.286580502986908,
+  "changed_frac": 0.6922524534625771
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09895833333333333,
+  "brightness": 0.5187363028526306,
+  "psnr_outside": 34.26840078830719,
+  "changed_frac": 0.3257865748778292
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.036458333333333336,
+  "brightness": 0.52499920129776,
+  "psnr_outside": 38.67735052108765,
+  "changed_frac": 0.3240132900913066
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.17708333333333334,
+  "brightness": 0.582550585269928,
+  "psnr_outside": 32.774983286857605,
+  "changed_frac": 0.14630227422518008
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3385416666666667,
+  "brightness": 0.3654199540615082,
+  "psnr_outside": 32.86760711669922,
+  "changed_frac": 0.38141748247813795
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.390625,
+  "brightness": 0.2739017605781555,
+  "psnr_outside": 25.72485864162445,
+  "changed_frac": 0.5245856139885545
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_009",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.390625,
+  "brightness": 0.2739017605781555,
+  "psnr_outside": 25.72485864162445,
+  "changed_frac": 0.5245856139885545
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.1274729073047638,
+  "psnr_outside": NaN,
+  "changed_frac": 0.3961960278420782
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.09375,
+  "brightness": 0.28201910853385925,
+  "psnr_outside": NaN,
+  "changed_frac": 0.20879524136766972
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.23056693375110626,
+  "psnr_outside": NaN,
+  "changed_frac": 0.1765714417759773
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.28125,
+  "brightness": 0.49240824580192566,
+  "psnr_outside": NaN,
+  "changed_frac": 0.08324592496141975
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3958333333333333,
+  "brightness": 0.21779613196849823,
+  "psnr_outside": NaN,
+  "changed_frac": 0.27442837938850306
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3854166666666667,
+  "brightness": 0.21396629512310028,
+  "psnr_outside": NaN,
+  "changed_frac": 0.2745250811792696
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_017",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3854166666666667,
+  "brightness": 0.21396629512310028,
+  "psnr_outside": NaN,
+  "changed_frac": 0.2745250811792696
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "apple",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.041666666666666664,
+  "brightness": 0.5631033778190613,
+  "psnr_outside": 37.6351676940918,
+  "changed_frac": 0.18735155647183643
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "kaya",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.06770833333333333,
+  "brightness": 0.6598632335662842,
+  "psnr_outside": 35.76127166748047,
+  "changed_frac": 0.14644946188593108
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "ffmpeg",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.8022291660308838,
+  "psnr_outside": 37.73547859191895,
+  "changed_frac": 0.2519174583654835
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "flashguard",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "빠른 장면 전환",
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.140625,
+  "brightness": 0.7317652106285095,
+  "psnr_outside": 28.288730430603028,
+  "changed_frac": 0.035642270688657406
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "globaldim",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.1875,
+  "brightness": 0.5198594927787781,
+  "psnr_outside": 33.79055109024048,
+  "changed_frac": 0.2702003761574074
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "lumi121",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.21354166666666666,
+  "brightness": 0.47845393419265747,
+  "psnr_outside": 31.436192512512207,
+  "changed_frac": 0.3531772943190587
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_hazard_002",
+  "method": "lumi122",
+  "control": false,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.21354166666666666,
+  "brightness": 0.47845393419265747,
+  "psnr_outside": 31.436192512512207,
+  "changed_frac": 0.3531772943190587
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.020833333333333332,
+  "brightness": 0.4611719846725464,
+  "psnr_outside": 27.457874933878582,
+  "changed_frac": 0.47500195915316357
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.052083333333333336,
+  "brightness": 0.6645897030830383,
+  "psnr_outside": 33.97187399864197,
+  "changed_frac": 0.1624981915509259
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.03125,
+  "brightness": 0.9825713634490967,
+  "psnr_outside": 36.75321388244629,
+  "changed_frac": 0.18280707465277787
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": true,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.21875,
+  "brightness": 0.9162024855613708,
+  "psnr_outside": 29.676268259684246,
+  "changed_frac": 0.009490087689686214
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.23958333333333334,
+  "brightness": 0.5487534403800964,
+  "psnr_outside": 33.06100193659464,
+  "changed_frac": 0.2520337516878858
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.23958333333333334,
+  "brightness": 0.494463175535202,
+  "psnr_outside": 28.981525818506878,
+  "changed_frac": 0.4177180788644547
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_000",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.23958333333333334,
+  "brightness": 0.494463175535202,
+  "psnr_outside": 28.981525818506878,
+  "changed_frac": 0.4177180788644547
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "apple",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.234375,
+  "brightness": 0.9801124334335327,
+  "psnr_outside": 41.06255658467611,
+  "changed_frac": 0.0007776331018518518
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "kaya",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.234375,
+  "brightness": 1.0,
+  "psnr_outside": 108.13080360867912,
+  "changed_frac": 0.0
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "ffmpeg",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": false,
+  "apple_risk_frac": 0.0,
+  "brightness": 0.9757791757583618,
+  "psnr_outside": 41.06465848286947,
+  "changed_frac": 0.005834508825231482
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "flashguard",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [
+   "휘도 플래시"
+  ],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": true,
+  "apple_left": true,
+  "apple_risk_frac": 0.234375,
+  "brightness": 0.9634799957275391,
+  "psnr_outside": 36.941092014312744,
+  "changed_frac": 0.0014090832368827161
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "globaldim",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.2604166666666667,
+  "brightness": 0.9278925061225891,
+  "psnr_outside": 37.090065479278564,
+  "changed_frac": 0.13824161482445987
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "lumi121",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3020833333333333,
+  "brightness": 0.8980119824409485,
+  "psnr_outside": 35.99599266052246,
+  "changed_frac": 0.20468604319380146
+ },
+ {
+  "set": "flash",
+  "id": "val_intersection_near_007",
+  "method": "lumi122",
+  "control": true,
+  "frames": [
+   192,
+   192
+  ],
+  "G_left": [],
+  "B2_left": false,
+  "pattern_left": false,
+  "flash_left": false,
+  "apple_left": true,
+  "apple_risk_frac": 0.3020833333333333,
+  "brightness": 0.8980119824409485,
+  "psnr_outside": 35.99599266052246,
+  "changed_frac": 0.20468604319380146
+ }
+]
