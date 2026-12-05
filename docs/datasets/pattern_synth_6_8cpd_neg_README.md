@@ -22,11 +22,11 @@
 |---|---|
 | `images/<묶음>/<id>.png` | 640×360 PNG 무손실 |
 | `masks/<묶음>/<id>.png` | `near_*` 만: 무늬를 그린 영역(0/255). 라벨은 안전 — 마스킹 학습에서 '여기엔 무늬가 있지만 위험 아님' 정보로 쓸 수 있음 |
-| `meta_all.jsonl` | 기준 목록. `id` · `image` · `mask`(near) · `label`(항상 "안전") · `neg_kind` · `source` · `video` · `frame` · `md5` · 무늬 매개변수(`kind`·`cpd`·`period_px`…) · `area` · `measured_contrast` · `G_pattern`·`G_area`(clean 전부 + near 5 % 표본) |
+| `meta_all.jsonl` | 기준 목록. `id` · `image` · `mask`(near) · `label`(항상 "안전") · `neg_kind` · `source` · `video` · `frame` · `md5` · 무늬 매개변수(`kind`·`cpd`·`period_px`…) · `area` · `measured_contrast` · `G_pattern`·`G_area`(전부 — 남은 것은 모두 G 패턴 아님) |
 
 ## 쓸 때 주의
 1. **위험 묶음과 같은 기준으로 `video` 단위로 학습/검증을 나누세요.** 같은 원본 프레임의 위험·안전 이미지가 학습과 검증에 갈라져 들어가면 누수입니다.
-2. 위험 20 만 장 대 안전 약 8 만 장 — 다른 안전 데이터와 섞어 비율을 맞추되, 이 묶음은 **빼지 말고** 넣는 것이 핵심(지름길 차단).
+2. 위험 20 만 장 대 안전 약 7.4 만 장 — 다른 안전 데이터와 섞어 비율을 맞추되, 이 묶음은 **빼지 말고** 넣는 것이 핵심(지름길 차단).
 3. 열화 증강(흐림·축소·압축)은 `near_lowc` 에는 괜찮지만(더 안전해짐), **위험 이미지에 넣을 때는 넣은 뒤 대비를 다시 재서** 기준을 넘는 것만 위험으로 두세요.
 4. 라이선스: DAVIS 2017 비상업 연구용, Tears of Steel CC BY 3.0 — 팀 내부 연구용.
 
